@@ -1,0 +1,9 @@
+# Exclude private PDFs, internal coaching plans, and batch scripts
+*.pdf
+Lesson_*_Plan*.md
+Draft_*_Notes.md
+Draft_*_Feedback.md
+Combined_Feedback_*.md
+*.bat
+transcripts/*.zip
+transcripts/*.webm

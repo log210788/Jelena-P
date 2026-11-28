@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Slide 11 — THE METHOD Personal Roadmap (3D Interactive) | Le Grand Spa Gstaad</title>
+
+  <!-- Luxury Editorial Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Three.js + GSAP + Lucide Icons -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    :root {
+      --bg-outer: #161B20;
+      --slide-bg: radial-gradient(circle at 52% 46%, #FCF9F3 0%, #F4EFE4 62%, #EAE2D2 100%);
+      --card-bg: rgba(252, 250, 245, 0.78);
+      --card-border: rgba(185, 168, 145, 0.34);
+      --card-shadow: 0 18px 40px -12px rgba(42, 54, 64, 0.12);
+      --text-primary: #1D2422;
+      --text-secondary: #4E5855;
+      --text-muted: #6C7572;
+      --eyebrow: #485E71;
+      --rule: rgba(120, 114, 102, 0.24);
+      --timeline-bg: rgba(72, 94, 113, 0.065);
+      --timeline-border: rgba(72, 94, 113, 0.14);
+    }
+
+    body[data-theme="evening"] {
+      --bg-outer: #090C0F;
+      --slide-bg: radial-gradient(circle at 52% 45%, #1E2933 0%, #131A21 64%, #0C1116 100%);
+      --card-bg: rgba(22, 30, 38, 0.74);
+      --card-border: rgba(255, 255, 255, 0.11);
+      --card-shadow: 0 22px 48px -12px rgba(0, 0, 0, 0.55);
+      --text-primary: #F7F4EE;
+      --text-secondary: #C6D2DC;
+      --text-muted: #8E9CA8;
+      --eyebrow: #9EC0DA;
+      --rule: rgba(255, 255, 255, 0.12);
+      --timeline-bg: rgba(255, 255, 255, 0.045);
+      --timeline-border: rgba(255, 255, 255, 0.1);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg-outer);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 18px 24px;
+      overflow-x: hidden;
+      transition: background 0.5s ease;
+    }
+
+    .serif { font-family: 'Cormorant Garamond', Georgia, serif; }
+
+    /* Presenter Control Bar */
+    .presenter-bar {
+      width: min(1380px, 96vw);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+      color: #DCE3E9;
+      font-size: 12.5px;
+    }
+    .btn-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .ctrl-btn {
+      background: rgba(255, 255, 255, 0.07);
+      color: #D7DFE6;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+    .ctrl-btn:hover {
+      background: rgba(255, 255, 255, 0.14);
+      color: #FFFFFF;
+    }
+    .ctrl-btn.active {
+      background: #C6835B;
+      border-color: #D99A73;
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+    .ctrl-btn.play-btn {
+      background: linear-gradient(135deg, #C6835B 0%, #A96843 100%);
+      border-color: rgba(255, 255, 255, 0.22);
+      color: #FFFFFF;
+      font-weight: 600;
+      padding: 6px 16px;
+    }
+    .ctrl-btn.play-btn:hover { filter: brightness(1.08); }
+
+    /* 16:9 Slide Stage */
+    .slide-stage {
+      width: min(1380px, 96vw);
+      aspect-ratio: 16 / 9;
+      background: var(--slide-bg);
+      border-radius: 10px;
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.55);
+      border: 1px solid rgba(201, 166, 107, 0.24);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 3.4% 4.4% 2.6%;
+      transition: background 0.6s ease;
+    }
+
+    #webgl-container {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .slide-ui {
+      position: relative;
+      z-index: 5;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      pointer-events: none;
+    }
+    .interactive { pointer-events: auto; }
+
+    /* Top Header */
+    .header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+    }
+    .eyebrow {
+      font-size: clamp(10.5px, 0.88vw, 13px);
+      letter-spacing: 0.17em;
+      text-transform: uppercase;
+      color: var(--eyebrow);
+      font-weight: 700;
+    }
+    .slide-title {
+      font-size: clamp(28px, 3.1vw, 46px);
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.06;
+      margin-top: 6px;
+      letter-spacing: -0.01em;
+    }
+    .slide-subtitle {
+      font-size: clamp(12.5px, 1.15vw, 17px);
+      color: var(--text-secondary);
+      margin-top: 5px;
+      font-weight: 400;
+    }
+
+    /* Guided Story Pill */
+    .story-pill {
+      background: var(--card-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--card-border);
+      box-shadow: var(--card-shadow);
+      padding: 9px 16px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: clamp(11px, 0.9vw, 13px);
+      color: var(--text-primary);
+      max-width: 460px;
+    }
+    .pulse-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #C6835B;
+      box-shadow: 0 0 0 4px rgba(198, 131, 91, 0.22);
+      flex-shrink: 0;
+    }
+
+    /* Spatial 3-Column Journey Grid */
+    .spatial-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 1fr 1.12fr;
+      align-items: center;
+      gap: 2.4%;
+      margin: auto 0;
+      height: 60%;
+    }
+    .left-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      justify-content: center;
+      height: 100%;
+    }
+    .center-dock {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+      height: 100%;
+      padding-bottom: 4px;
+    }
+    .right-dock {
+      display: flex;
+      align-items: center;
+      height: 100%;
+    }
+
+    /* Glassmorphic Luxury Cards */
+    .journey-card {
+      background: var(--card-bg);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--card-border);
+      box-shadow: var(--card-shadow);
+      border-radius: 10px;
+      padding: clamp(14px, 1.4vw, 22px) clamp(16px, 1.6vw, 24px);
+      cursor: pointer;
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+      position: relative;
+    }
+    .journey-card:hover {
+      transform: translateY(-3px);
+    }
+    .journey-card.dimmed {
+      opacity: 0.42;
+      transform: scale(0.98);
+    }
+    .journey-card.focused {
+      opacity: 1 !important;
+      transform: translateY(-4px) scale(1.02);
+      box-shadow: 0 24px 50px -12px rgba(71, 93, 112, 0.32);
+    }
+
+    .card-01 { border-left: 4px solid #C6835B; }
+    .card-02 { border-left: 4px solid #5E8770; }
+    .card-03-bridge {
+      border-top: 3.5px solid #698DA8;
+      text-align: center;
+      width: 94%;
+      padding: clamp(12px, 1.15vw, 17px) clamp(14px, 1.4vw, 20px);
+    }
+    .card-04-outcome {
+      width: 100%;
+      background: linear-gradient(145deg, rgba(69, 91, 110, 0.94) 0%, rgba(46, 63, 78, 0.96) 100%);
+      border: 1px solid rgba(209, 174, 118, 0.48);
+      color: #F9F7F2;
+      padding: clamp(18px, 1.8vw, 28px);
+      box-shadow: 0 24px 52px -12px rgba(32, 46, 58, 0.38);
+    }
+
+    .badge-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: clamp(9.5px, 0.76vw, 11.5px);
+      text-transform: uppercase;
+      letter-spacing: 0.11em;
+      font-weight: 700;
+      margin-bottom: 5px;
+    }
+    .card-h {
+      font-size: clamp(19px, 1.85vw, 27px);
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.12;
+    }
+    .card-sub {
+      font-size: clamp(11.5px, 1vw, 14.5px);
+      font-weight: 600;
+      color: var(--text-primary);
+      opacity: 0.9;
+      margin-top: 3px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .card-p {
+      font-size: clamp(10.5px, 0.9vw, 13.2px);
+      line-height: 1.45;
+      color: var(--text-secondary);
+      margin-top: 5px;
+    }
+
+    .outcome-list {
+      margin-top: 14px;
+      padding-top: 13px;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: clamp(10.5px, 0.9vw, 13.2px);
+      color: #DFECF5;
+    }
+    .outcome-item {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    /* Bottom Touchpoint Bar & Footer */
+    .timeline-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--timeline-bg);
+      border: 1px solid var(--timeline-border);
+      backdrop-filter: blur(8px);
+      border-radius: 7px;
+      padding: 8px 18px;
+      font-size: clamp(9.5px, 0.8vw, 11.8px);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      margin-bottom: 9px;
+    }
+    .tl-step {
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+    .tl-step:hover { transform: translateY(-1px); opacity: 0.85; }
+
+    .footer-row {
+      border-top: 1px solid var(--rule);
+      padding-top: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: clamp(9.5px, 0.78vw, 11.5px);
+      color: var(--text-muted);
+    }
+    .footer-brand {
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-weight: 500;
+    }
+
+    @media print {
+      @page { size: 16in 9in; margin: 0; }
+      body { background: #F6F3EC !important; padding: 0; margin: 0; }
+      .presenter-bar { display: none !important; }
+      .slide-stage { width: 100vw; height: 100vh; border-radius: 0; box-shadow: none; border: none; }
+    }
+  </style>
+</head>
+<body data-theme="ivory">
+
+  <!-- Top Presenter Controls -->
+  <div class="presenter-bar" id="presenter-bar">
+    <div class="btn-group">
+      <a id="back-sanctuary-link" href="./index.html" class="ctrl-btn" style="text-decoration:none; background:rgba(255,255,255,0.12);">← Sanctuary &amp; Transcript</a>
+      <button id="btn-play" class="ctrl-btn play-btn" onclick="toggleGuidedTour()">
+        <span id="play-symbol">▶</span> <span id="play-text">Play 3D Journey</span>
+      </button>
+      <button id="step-0" class="ctrl-btn active" onclick="selectStage(0)">Full Overview</button>
+      <button id="step-1" class="ctrl-btn" onclick="selectStage(1)">01 · Self-Awareness</button>
+      <button id="step-2" class="ctrl-btn" onclick="selectStage(2)">02 · S-Drive Scan</button>
+      <button id="step-3" class="ctrl-btn" onclick="selectStage(3)">1:1 Synthesis</button>
+      <button id="step-4" class="ctrl-btn" onclick="selectStage(4)">03 · Personal Roadmap</button>
+    </div>
+
+    <div class="btn-group">
+      <button id="theme-ivory" class="ctrl-btn active" onclick="switchTheme('ivory')">Bellevue Ivory</button>
+      <button id="theme-evening" class="ctrl-btn" onclick="switchTheme('evening')">Alpine Evening</button>
+      <button class="ctrl-btn" onclick="window.print()">Print / 16:9 PDF</button>
+    </div>
+  </div>
+
+  <!-- 16:9 Presentation Canvas -->
+  <div class="slide-stage" id="slide-stage">
+    <!-- Three.js WebGL Container -->
+    <div id="webgl-container"></div>
+
+    <!-- Editorial Foreground UI -->
+    <div class="slide-ui">
+      <!-- Header -->
+      <div class="header-row">
+        <div class="anim-in">
+          <div class="eyebrow">11 / 03 / PERSONAL ROADMAP</div>
+          <h1 class="slide-title serif">THE METHOD Personal Roadmap</h1>
+          <p class="slide-subtitle">Two sources of insight. One personalised direction.</p>
+        </div>
+
+        <div class="story-pill interactive anim-in" id="story-pill">
+          <span class="pulse-dot" id="story-dot"></span>
+          <span id="story-caption">Move cursor to tilt 3D sculpture · Click any stage or press <strong>Space</strong> to step through</span>
+        </div>
+      </div>
+
+      <!-- Spatial 3-Column Journey Cards -->
+      <div class="spatial-grid">
+        <!-- Left: Two Parallel Sources -->
+        <div class="left-stack">
+          <div id="jcard-1" class="journey-card card-01 interactive anim-in" onclick="selectStage(1)">
+            <div class="badge-row" style="color: #B46A42;">
+              <span>01 · Subjective Insight</span>
+              <span>Before / At Arrival · 12 Min</span>
+            </div>
+            <div class="card-h serif">Self-awareness</div>
+            <div class="card-sub">Digital Wellness Concierge</div>
+            <p class="card-p">
+              Private QR questionnaire capturing goals, daily habits, lifestyle &amp; personal preferences.
+            </p>
+          </div>
+
+          <div id="jcard-2" class="journey-card card-02 interactive anim-in" onclick="selectStage(2)">
+            <div class="badge-row" style="color: #4D7B62;">
+              <span>02 · Wellness Assessment</span>
+              <span>At Le Grand Spa</span>
+            </div>
+            <div class="card-h serif">Personalised assessment</div>
+            <div class="card-sub">S-Drive wellness report</div>
+            <p class="card-p">
+              Needle-free 4-strand hair scan mapping 90-day nutritional &amp; lifestyle wellness priorities.
+            </p>
+          </div>
+        </div>
+
+        <!-- Center: Positioned beneath the Three.js 3D Synthesis Gyroscope -->
+        <div class="center-dock">
+          <div id="jcard-3" class="journey-card card-03-bridge interactive anim-in" onclick="selectStage(3)">
+            <div class="badge-row" style="justify-content: center; color: #547A97;">
+              <span>1:1 Human Interpretation · 60 Min</span>
+            </div>
+            <div class="card-h serif" style="font-size: clamp(17px, 1.55vw, 23px);">
+              THE METHOD integrates and interprets
+            </div>
+            <p class="card-p">
+              Both sources reviewed together against the guest’s goals, spa treatments &amp; daily life <em>(in-spa or online)</em>.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right: One Personalised Direction -->
+        <div class="right-dock">
+          <div id="jcard-4" class="journey-card card-04-outcome interactive anim-in" onclick="selectStage(4)">
+            <div class="badge-row" style="color: #E7C696;">
+              <span>03 · Personalised Direction</span>
+              <span>90 Days Beyond Stay</span>
+            </div>
+            <div class="card-h serif" style="color: #FFFFFF; font-size: clamp(23px, 2.3vw, 34px);">
+              Personal Roadmap
+            </div>
+            <div class="card-sub" style="color: #E3EFF8; opacity: 1;">
+              Personalised nutrition &amp; lifestyle plan
+            </div>
+            <div class="outcome-list">
+              <div class="outcome-item"><span style="color:#EBB68E;">◆</span> 3 clear 90-day priority tiers for daily balance</div>
+              <div class="outcome-item"><span style="color:#A8D3B8;">◆</span> Optimal Plate™ nutrition &amp; lifestyle rituals</div>
+              <div class="outcome-item"><span style="color:#E7C696;">◆</span> Travels home with the guest after check-out</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Journey Touchpoints & Footer -->
+      <div class="anim-in">
+        <div class="timeline-strip interactive">
+          <span class="tl-step" onclick="selectStage(1)"><strong style="color:#C6835B;">01 Scan QR</strong> · Digital Intake</span>
+          <span style="opacity:0.45;">───▶</span>
+          <span class="tl-step" onclick="selectStage(2)"><strong style="color:#5E8770;">02 Le Grand Spa</strong> · Hair Sample</span>
+          <span style="opacity:0.45;">───▶</span>
+          <span class="tl-step" onclick="selectStage(3)"><strong style="color:#698DA8;">03 Consultation</strong> · 1:1 Synthesis</span>
+          <span style="opacity:0.45;">───▶</span>
+          <span class="tl-step" onclick="selectStage(4)"><strong style="color:#C59D62;">04 At Home</strong> · 90-Day Roadmap</span>
+        </div>
+
+        <div class="footer-row">
+          <span>Personalised coaching, not medical diagnosis or treatment.</span>
+          <span class="footer-brand">THE METHOD BY JELENA &nbsp;·&nbsp; LE GRAND SPA GSTAAD &nbsp;&nbsp;&nbsp; 11</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    if (window.lucide) lucide.createIcons();
+    if (window.self !== window.top) {
+      const backLink = document.getElementById('back-sanctuary-link');
+      if (backLink) backLink.style.display = 'none';
+    }
+
+    // =========================================================================
+    // THREE.JS 3D LIVING CONVERGENCE SCULPTURE + GSAP CHOREOGRAPHY
+    // =========================================================================
+    const container = document.getElementById('webgl-container');
+    const stageEl = document.getElementById('slide-stage');
+
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(36, 16 / 9, 0.1, 100);
+    camera.position.set(0, 0.15, 13.2);
+    const lookTarget = new THREE.Vector3(0, 0.05, 0);
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    container.appendChild(renderer.domElement);
+
+    function resizeRenderer() {
+      const rect = stageEl.getBoundingClientRect();
+      renderer.setSize(rect.width, rect.height);
+      camera.aspect = rect.width / rect.height;
+      camera.updateProjectionMatrix();
+    }
+    window.addEventListener('resize', resizeRenderer);
+    resizeRenderer();
+
+    // Root 3D Sculpture Group (tilts gently with cursor)
+    const rootGroup = new THREE.Group();
+    rootGroup.position.set(0, 0.35, 0);
+    scene.add(rootGroup);
+
+    // Lighting
+    const ambientLight = new THREE.AmbientLight(0xffffff, 0.85);
+    scene.add(ambientLight);
+
+    const keyLight = new THREE.DirectionalLight(0xfff4e4, 1.15);
+    keyLight.position.set(4, 6, 7);
+    scene.add(keyLight);
+
+    const corePointLight = new THREE.PointLight(0xe5b879, 1.6, 9);
+    corePointLight.position.set(0, 0.2, 1.2);
+    rootGroup.add(corePointLight);
+
+    // Procedural Soft Glow Sprite Texture (works offline / file:// without CORS)
+    function createGlowTexture() {
+      const c = document.createElement('canvas');
+      c.width = 64; c.height = 64;
+      const g = c.getContext('2d');
+      const grad = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+      grad.addColorStop(0, 'rgba(255,255,255,1)');
+      grad.addColorStop(0.32, 'rgba(255,255,255,0.75)');
+      grad.addColorStop(0.7, 'rgba(255,255,255,0.16)');
+      grad.addColorStop(1, 'rgba(255,255,255,0)');
+      g.fillStyle = grad;
+      g.fillRect(0, 0, 64, 64);
+      return new THREE.CanvasTexture(c);
+    }
+    const glowTex = createGlowTexture();
+
+    // 1. Define 3D Converging & Braided Curves
+    // Stream 1: Terracotta (Upper-Left -> Center Synthesis Core)
+    const curveTerracotta = new THREE.CatmullRomCurve3([
+      new THREE.Vector3(-6.2, 1.75, -0.4),
+      new THREE.Vector3(-4.1, 1.45, 0.55),
+      new THREE.Vector3(-2.1, 0.72, -0.35),
+      new THREE.Vector3(-0.75, 0.25, 0.2),
+      new THREE.Vector3(0, 0.15, 0)
+    ]);
+
+    // Stream 2: Alpine Sage (Lower-Left -> Center Synthesis Core)
+    const curveSage = new THREE.CatmullRomCurve3([
+      new THREE.Vector3(-6.2, -1.55, 0.4),
+      new THREE.Vector3(-4.1, -1.25, -0.5),
+      new THREE.Vector3(-2.1, -0.52, 0.38),
+      new THREE.Vector3(-0.75, -0.05, -0.2),
+      new THREE.Vector3(0, 0.15, 0)
+    ]);
+
+    // Stream 3: Three-Strand 90-Day Personal Roadmap Helix (Center -> Right Outcome)
+    const roadmapCurves = [];
+    for (let s = 0; s < 3; s++) {
+      const pts = [];
+      const steps = 32;
+      for (let i = 0; i <= steps; i++) {
+        const t = i / steps;
+        const x = t * 6.0;
+        const env = Math.sin(Math.min(1, t * 1.25) * Math.PI * 0.85) * 0.42;
+        const angle = t * Math.PI * 3.4 + (s * Math.PI * 2) / 3;
+        const y = 0.15 + Math.sin(angle) * env;
+        const z = Math.cos(angle) * env;
+        pts.push(new THREE.Vector3(x, y, z));
+      }
+      roadmapCurves.push(new THREE.CatmullRomCurve3(pts));
+    }
+
+    // Build delicate 3D Silk Tubes
+    const matTerra = new THREE.MeshPhongMaterial({ color: 0xc6835b, transparent: true, opacity: 0.48, shininess: 80 });
+    const matSage = new THREE.MeshPhongMaterial({ color: 0x5e8770, transparent: true, opacity: 0.48, shininess: 80 });
+    const helixPalette = [0xc9965b, 0x5e8770, 0x56748c];
+    const helixMats = helixPalette.map(col => new THREE.MeshPhongMaterial({ color: col, transparent: true, opacity: 0.52, shininess: 90 }));
+
+    const tubeTerra = new THREE.Mesh(new THREE.TubeGeometry(curveTerracotta, 72, 0.028, 10, false), matTerra);
+    const tubeSage = new THREE.Mesh(new THREE.TubeGeometry(curveSage, 72, 0.028, 10, false), matSage);
+    rootGroup.add(tubeTerra, tubeSage);
+
+    roadmapCurves.forEach((crv, idx) => {
+      const mesh = new THREE.Mesh(new THREE.TubeGeometry(crv, 80, 0.026, 10, false), helixMats[idx]);
+      rootGroup.add(mesh);
+    });
+
+    // 2. Center "THE METHOD" 3D Gyroscopic Synthesis Vessel at (0, 0.15, 0)
+    const coreGroup = new THREE.Group();
+    coreGroup.position.set(0, 0.15, 0);
+    rootGroup.add(coreGroup);
+
+    // Faceted Inner Crystal
+    const crystalGeo = new THREE.IcosahedronGeometry(0.46, 1);
+    const crystalMat = new THREE.MeshPhongMaterial({
+      color: 0x698da8,
+      emissive: 0x243746,
+      specular: 0xfff0d6,
+      shininess: 120,
+      transparent: true,
+      opacity: 0.34,
+      flatShading: true
+    });
+    const crystalMesh = new THREE.Mesh(crystalGeo, crystalMat);
+    coreGroup.add(crystalMesh);
+
+    const wireMat = new THREE.MeshBasicMaterial({ color: 0xc89f65, wireframe: true, transparent: true, opacity: 0.55 });
+    const wireMesh = new THREE.Mesh(new THREE.IcosahedronGeometry(0.47, 1), wireMat);
+    coreGroup.add(wireMesh);
+
+    // Warm Champagne Inner Pearl
+    const pearlMesh = new THREE.Mesh(
+      new THREE.SphereGeometry(0.16, 24, 24),
+      new THREE.MeshBasicMaterial({ color: 0xf6dcb3 })
+    );
+    coreGroup.add(pearlMesh);
+
+    // Core Halo Sprite
+    const haloMat = new THREE.SpriteMaterial({ map: glowTex, color: 0xd9ad6f, transparent: true, opacity: 0.55, blending: THREE.AdditiveBlending });
+    const haloSprite = new THREE.Sprite(haloMat);
+    haloSprite.scale.set(2.4, 2.4, 1);
+    coreGroup.add(haloSprite);
+
+    // 3 Orbital Gimbal Rings (Terracotta, Sage, Slate-Gold)
+    const ringConfigs = [
+      { r: 0.88, col: 0xc6835b, rx: 0.9, ry: 0.3 },
+      { r: 0.72, col: 0x5e8770, rx: -0.7, ry: 1.0 },
+      { r: 0.58, col: 0x587892, rx: 0.3, ry: -0.9 }
+    ];
+    const rings = ringConfigs.map(cfg => {
+      const m = new THREE.Mesh(
+        new THREE.TorusGeometry(cfg.r, 0.013, 12, 90),
+        new THREE.MeshBasicMaterial({ color: cfg.col, transparent: true, opacity: 0.68 })
+      );
+      m.rotation.set(cfg.rx, cfg.ry, 0);
+      coreGroup.add(m);
+      return m;
+    });
+
+    // 3. 750 Flowing 3D Energy Particles Along All Pathways
+    const PARTICLE_COUNT = 750;
+    const pPositions = new Float32Array(PARTICLE_COUNT * 3);
+    const pColors = new Float32Array(PARTICLE_COUNT * 3);
+    const pData = [];
+
+    const cTerra = new THREE.Color(0xd48455);
+    const cSage = new THREE.Color(0x5d8f72);
+    const cGold = new THREE.Color(0xd7ae72);
+    const cSlate = new THREE.Color(0x6b92b0);
+
+    for (let i = 0; i < PARTICLE_COUNT; i++) {
+      let group = 0; // 0 = terra, 1 = sage, 2 = roadmap helix
+      if (i >= 240 && i < 480) group = 1;
+      else if (i >= 480) group = 2;
+
+      const strand = i % 3;
+      pData.push({
+        group,
+        strand,
+        t: Math.random(),
+        speed: 0.0018 + Math.random() * 0.0022,
+        spreadX: (Math.random() - 0.5) * 0.14,
+        spreadY: (Math.random() - 0.5) * 0.14,
+        spreadZ: (Math.random() - 0.5) * 0.14,
+        phase: Math.random() * Math.PI * 2
+      });
+
+      let col = cTerra;
+      if (group === 1) col = cSage;
+      else if (group === 2) col = strand === 0 ? cGold : (strand === 1 ? cSage : cSlate);
+
+      pColors[i * 3] = col.r;
+      pColors[i * 3 + 1] = col.g;
+      pColors[i * 3 + 2] = col.b;
+    }
+
+    const pGeo = new THREE.BufferGeometry();
+    pGeo.setAttribute('position', new THREE.BufferAttribute(pPositions, 3));
+    pGeo.setAttribute('color', new THREE.BufferAttribute(pColors, 3));
+
+    const pMat = new THREE.PointsMaterial({
+      size: 0.14,
+      map: glowTex,
+      vertexColors: true,
+      transparent: true,
+      opacity: 0.9,
+      depthWrite: false
+    });
+    const particleSystem = new THREE.Points(pGeo, pMat);
+    rootGroup.add(particleSystem);
+
+    // Subtle Floating Ambient Alpine Dust Particles
+    const DUST_COUNT = 120;
+    const dustPos = new Float32Array(DUST_COUNT * 3);
+    for (let i = 0; i < DUST_COUNT; i++) {
+      dustPos[i * 3] = (Math.random() - 0.5) * 15;
+      dustPos[i * 3 + 1] = (Math.random() - 0.5) * 8;
+      dustPos[i * 3 + 2] = (Math.random() - 0.5) * 5 - 1;
+    }
+    const dustGeo = new THREE.BufferGeometry();
+    dustGeo.setAttribute('position', new THREE.BufferAttribute(dustPos, 3));
+    const dustMat = new THREE.PointsMaterial({
+      size: 0.07,
+      map: glowTex,
+      color: 0xc6a97e,
+      transparent: true,
+      opacity: 0.32,
+      depthWrite: false
+    });
+    const dustPoints = new THREE.Points(dustGeo, dustMat);
+    scene.add(dustPoints);
+
+    // Mouse Parallax Tracking
+    const mouse = { x: 0, y: 0, targetX: 0, targetY: 0 };
+    stageEl.addEventListener('mousemove', (e) => {
+      const r = stageEl.getBoundingClientRect();
+      mouse.targetX = ((e.clientX - r.left) / r.width - 0.5) * 2;
+      mouse.targetY = ((e.clientY - r.top) / r.height - 0.5) * 2;
+    });
+    stageEl.addEventListener('mouseleave', () => {
+      mouse.targetX = 0;
+      mouse.targetY = 0;
+    });
+
+    // Animation Loop
+    let activeStage = 0;
+    let clockTime = 0;
+    const tmpVec = new THREE.Vector3();
+
+    function animate() {
+      requestAnimationFrame(animate);
+      clockTime += 0.012;
+
+      // Smooth mouse parallax on sculpture
+      mouse.x += (mouse.targetX - mouse.x) * 0.06;
+      mouse.y += (mouse.targetY - mouse.y) * 0.06;
+      rootGroup.rotation.y = mouse.x * 0.16 + Math.sin(clockTime * 0.4) * 0.03;
+      rootGroup.rotation.x = mouse.y * 0.10 + Math.cos(clockTime * 0.3) * 0.02;
+
+      // Spin 3D Synthesis Gyroscope
+      crystalMesh.rotation.y += 0.006;
+      crystalMesh.rotation.x += 0.004;
+      wireMesh.rotation.y = crystalMesh.rotation.y;
+      wireMesh.rotation.x = crystalMesh.rotation.x;
+
+      rings[0].rotation.z += 0.008;
+      rings[0].rotation.x += 0.003;
+      rings[1].rotation.y -= 0.009;
+      rings[1].rotation.z += 0.004;
+      rings[2].rotation.x += 0.010;
+      rings[2].rotation.y += 0.005;
+
+      const pulse = 1 + Math.sin(clockTime * 2.4) * 0.06;
+      pearlMesh.scale.setScalar(pulse);
+      dustPoints.rotation.y = clockTime * 0.02;
+
+      // Update flowing 3D curve particles
+      const posAttr = pGeo.attributes.position;
+      for (let i = 0; i < PARTICLE_COUNT; i++) {
+        const d = pData[i];
+        let boost = 1.0;
+        if (activeStage === 1 && d.group === 0) boost = 2.2;
+        if (activeStage === 2 && d.group === 1) boost = 2.2;
+        if (activeStage === 3) boost = 1.5;
+        if (activeStage === 4 && d.group === 2) boost = 2.2;
+
+        d.t = (d.t + d.speed * boost) % 1;
+
+        if (d.group === 0) curveTerracotta.getPointAt(d.t, tmpVec);
+        else if (d.group === 1) curveSage.getPointAt(d.t, tmpVec);
+        else roadmapCurves[d.strand].getPointAt(d.t, tmpVec);
+
+        const taper = Math.sin(d.t * Math.PI);
+        const wave = Math.sin(clockTime * 2.5 + d.phase) * 0.06 * taper;
+        posAttr.array[i * 3] = tmpVec.x + d.spreadX * taper;
+        posAttr.array[i * 3 + 1] = tmpVec.y + d.spreadY * taper + wave;
+        posAttr.array[i * 3 + 2] = tmpVec.z + d.spreadZ * taper;
+      }
+      posAttr.needsUpdate = true;
+
+      camera.lookAt(lookTarget);
+      renderer.render(scene, camera);
+    }
+    animate();
+
+    // Entrance GSAP Choreography
+    gsap.from('.anim-in', {
+      y: 16,
+      opacity: 0,
+      duration: 0.75,
+      stagger: 0.08,
+      ease: 'power3.out'
+    });
+
+    // =========================================================================
+    // INTERACTIVE STAGE CAMERA + STORYTELLING CONTROLS
+    // =========================================================================
+    const stageViews = {
+      0: {
+        cam: { x: 0, y: 0.15, z: 13.2 },
+        look: { x: 0, y: 0.05, z: 0 },
+        dot: '#C6835B',
+        caption: 'Two sources of insight converge through 1:1 interpretation into one 90-day Personal Roadmap'
+      },
+      1: {
+        cam: { x: -2.2, y: 0.75, z: 10.2 },
+        look: { x: -2.5, y: 0.65, z: 0 },
+        dot: '#C6835B',
+        caption: 'Stage 01 · Guest scans the QR before or at arrival to complete the 12-min Digital Concierge'
+      },
+      2: {
+        cam: { x: -2.2, y: -0.55, z: 10.2 },
+        look: { x: -2.5, y: -0.55, z: 0 },
+        dot: '#5E8770',
+        caption: 'Stage 02 · Quick needle-free 4-strand hair scan at Le Grand Spa maps 90-day wellness priorities'
+      },
+      3: {
+        cam: { x: 0, y: 0.35, z: 9.2 },
+        look: { x: 0, y: 0.25, z: 0 },
+        dot: '#698DA8',
+        caption: '1:1 Synthesis · Jelena reviews both sources together against the guest’s goals & daily routine'
+      },
+      4: {
+        cam: { x: 2.3, y: 0.2, z: 10.2 },
+        look: { x: 2.5, y: 0.15, z: 0 },
+        dot: '#D4AB6A',
+        caption: 'Stage 03 · Guest leaves Le Grand Spa with a personalised 90-day nutrition & lifestyle plan'
+      }
+    };
+
+    function selectStage(idx) {
+      activeStage = idx;
+      const v = stageViews[idx];
+
+      // Smooth 3D Camera Glide via GSAP
+      gsap.to(camera.position, {
+        x: v.cam.x,
+        y: v.cam.y,
+        z: v.cam.z,
+        duration: 1.15,
+        ease: 'power3.inOut'
+      });
+      gsap.to(lookTarget, {
+        x: v.look.x,
+        y: v.look.y,
+        z: v.look.z,
+        duration: 1.15,
+        ease: 'power3.inOut'
+      });
+
+      // Highlight 3D Synthesis Core when Stage 3 is focused
+      gsap.to(coreGroup.scale, {
+        x: idx === 3 ? 1.28 : 1.0,
+        y: idx === 3 ? 1.28 : 1.0,
+        z: idx === 3 ? 1.28 : 1.0,
+        duration: 0.8,
+        ease: 'back.out(1.6)'
+      });
+
+      // Update Top Buttons
+      for (let i = 0; i <= 4; i++) {
+        document.getElementById('step-' + i).classList.toggle('active', i === idx);
+      }
+
+      // Update Cards Focus / Dimming
+      for (let c = 1; c <= 4; c++) {
+        const card = document.getElementById('jcard-' + c);
+        card.classList.remove('dimmed', 'focused');
+        if (idx !== 0) {
+          if (c === idx) card.classList.add('focused');
+          else card.classList.add('dimmed');
+        }
+      }
+
+      // Update Story Pill
+      document.getElementById('story-dot').style.background = v.dot;
+      document.getElementById('story-caption').innerHTML = v.caption;
+    }
+
+    // Guided Auto-Play Tour
+    let tourInterval = null;
+    function toggleGuidedTour() {
+      const sym = document.getElementById('play-symbol');
+      const txt = document.getElementById('play-text');
+      if (tourInterval) {
+        clearInterval(tourInterval);
+        tourInterval = null;
+        sym.textContent = '▶';
+        txt.textContent = 'Play 3D Journey';
+        selectStage(0);
+        return;
+      }
+      sym.textContent = '■';
+      txt.textContent = 'Stop Tour';
+      let s = 1;
+      selectStage(s);
+      tourInterval = setInterval(() => {
+        s++;
+        if (s > 4) {
+          clearInterval(tourInterval);
+          tourInterval = null;
+          sym.textContent = '▶';
+          txt.textContent = 'Play 3D Journey';
+          selectStage(0);
+        } else {
+          selectStage(s);
+        }
+      }, 3600);
+    }
+
+    // Theme Switcher (Bellevue Ivory vs Alpine Evening)
+    function switchTheme(mode) {
+      document.body.setAttribute('data-theme', mode);
+      document.getElementById('theme-ivory').classList.toggle('active', mode === 'ivory');
+      document.getElementById('theme-evening').classList.toggle('active', mode === 'evening');
+
+      if (mode === 'evening') {
+        pMat.blending = THREE.AdditiveBlending;
+        pMat.size = 0.165;
+        matTerra.opacity = 0.65;
+        matSage.opacity = 0.65;
+        haloMat.opacity = 0.8;
+      } else {
+        pMat.blending = THREE.NormalBlending;
+        pMat.size = 0.14;
+        matTerra.opacity = 0.48;
+        matSage.opacity = 0.48;
+        haloMat.opacity = 0.55;
+      }
+      pMat.needsUpdate = true;
+    }
+
+    // Keyboard Presenter Shortcuts (Space = advance stage, 0-4 = jump to stage)
+    window.addEventListener('keydown', (e) => {
+      if (e.code === 'Space') {
+        e.preventDefault();
+        selectStage((activeStage + 1) % 5);
+      } else if (e.key >= '0' && e.key <= '4') {
+        selectStage(parseInt(e.key, 10));
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,3156 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="page-title">Jelena's Peaceful English Sanctuary | Lesson 04 (Latest) Transcript & Vocabulary</title>
+
+  <!-- Google Fonts: Cormorant Garamond (Literary Serif), Plus Jakarta Sans (Soft Modern UI), JetBrains Mono (Timestamps & IPA) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            parchment: {
+              50: '#fbf9f5',
+              100: '#f6f1e7',
+              200: '#ede3d1',
+              300: '#dfd0b5',
+              400: '#cbb38e',
+              500: '#b6966b',
+            },
+            autumn: {
+              50: '#fcf6f0',
+              100: '#f7e9db',
+              200: '#eed0b5',
+              300: '#e2b086',
+              400: '#d38c57',
+              500: '#be6f38',
+              600: '#a3582b',
+              700: '#854524',
+              800: '#6c3921',
+            },
+            sage: {
+              50: '#f4f7f5',
+              100: '#e4ece7',
+              200: '#cadad1',
+              300: '#a5bfb1',
+              400: '#7b9f8d',
+              500: '#5b826f',
+              600: '#476858',
+              700: '#3a5448',
+              800: '#30443b',
+            },
+            slatewarm: {
+              700: '#3d4441',
+              800: '#2b312e',
+              900: '#1e2321',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- GSAP for Gentle Animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+  <!-- Popper & Tippy.js for Interactive Vocabulary Explanations -->
+  <script src="https://unpkg.com/@popperjs/core@2"></script>
+  <script src="https://unpkg.com/tippy.js@6"></script>
+  <link rel="stylesheet" href="https://unpkg.com/tippy.js@6/animations/shift-away.css" />
+
+  <!-- Canvas Confetti for Gentle Practice Encouragement -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+  <style>
+    :root {
+      --bg-base: #f9f6f0;
+      --bg-card: rgba(255, 253, 249, 0.90);
+      --bg-subcard: rgba(255, 255, 255, 0.94);
+      --border-soft: #e6decb;
+      --border-accent: #d9c8b0;
+      --text-main: #2b312e;
+      --text-muted: #5c6660;
+      --grad-1: rgba(238, 208, 181, 0.42);
+      --grad-2: rgba(202, 218, 209, 0.48);
+      --grad-3: rgba(246, 241, 231, 0.70);
+    }
+
+    body[data-theme="winchester"] {
+      --bg-base: #f3f6f5;
+      --bg-card: rgba(252, 254, 253, 0.91);
+      --bg-subcard: rgba(255, 255, 255, 0.95);
+      --border-soft: #d7e2dc;
+      --border-accent: #b8ccc2;
+      --text-main: #26312d;
+      --text-muted: #52635c;
+      --grad-1: rgba(202, 218, 209, 0.50);
+      --grad-2: rgba(219, 228, 238, 0.48);
+      --grad-3: rgba(244, 240, 230, 0.55);
+    }
+
+    body[data-theme="twilight"] {
+      --bg-base: #f5efe6;
+      --bg-card: rgba(253, 249, 242, 0.92);
+      --bg-subcard: rgba(255, 252, 247, 0.96);
+      --border-soft: #e2d2be;
+      --border-accent: #cfaea0;
+      --text-main: #2d2622;
+      --text-muted: #665850;
+      --grad-1: rgba(226, 176, 134, 0.36);
+      --grad-2: rgba(214, 196, 176, 0.42);
+      --grad-3: rgba(235, 220, 202, 0.55);
+    }
+
+    body {
+      background-color: var(--bg-base);
+      background-image:
+        radial-gradient(at 8% 5%, var(--grad-1) 0px, transparent 52%),
+        radial-gradient(at 92% 18%, var(--grad-2) 0px, transparent 52%),
+        radial-gradient(at 50% 88%, var(--grad-3) 0px, transparent 58%);
+      background-attachment: fixed;
+      color: var(--text-main);
+      transition: background-color 0.5s ease, color 0.4s ease;
+      overflow-x: hidden;
+    }
+
+    .sanctuary-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border-soft);
+      box-shadow: 0 12px 36px -10px rgba(91, 130, 111, 0.08), 0 4px 14px -3px rgba(43, 49, 46, 0.04);
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .sanctuary-subcard {
+      background: var(--bg-subcard);
+      border: 1px solid var(--border-soft);
+      box-shadow: 0 4px 14px -4px rgba(43, 49, 46, 0.04);
+      transition: all 0.25s ease;
+    }
+
+    /* Inline Vocabulary Highlight in Transcript */
+    .vocab-mark {
+      display: inline-block;
+      background: linear-gradient(120deg, rgba(226, 176, 134, 0.25) 0%, rgba(165, 191, 177, 0.28) 100%);
+      border-bottom: 2px dashed #a3582b;
+      color: #5b3216;
+      font-weight: 600;
+      padding: 0px 5px;
+      margin: 0 1px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      position: relative;
+    }
+
+    .vocab-mark:hover, .vocab-mark.active-vocab {
+      background: linear-gradient(120deg, rgba(190, 111, 56, 0.25) 0%, rgba(91, 130, 111, 0.32) 100%);
+      border-bottom-style: solid;
+      border-bottom-color: #476858;
+      transform: translateY(-1px);
+      box-shadow: 0 3px 10px rgba(163, 88, 43, 0.14);
+    }
+
+    body.hide-vocab-highlights .vocab-mark {
+      background: transparent !important;
+      border-bottom: none !important;
+      color: inherit !important;
+      font-weight: inherit !important;
+      padding: 0 !important;
+      box-shadow: none !important;
+    }
+
+    /* Note-taker fix badge */
+    .asr-fix-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.72rem;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #f4f7f5;
+      color: #476858;
+      border: 1px solid #cadad1;
+      padding: 1px 7px;
+      border-radius: 999px;
+      margin-left: 4px;
+      vertical-align: middle;
+    }
+
+    body.hide-asr-fixes .asr-fix-pill {
+      display: none !important;
+    }
+
+    /* Custom Tippy Tooltip Theme: Peaceful Autumn */
+    .tippy-box[data-theme~='autumn-sanctuary'] {
+      background-color: #fffdf9;
+      color: #2b312e;
+      border: 1px solid #dfd0b5;
+      border-radius: 1rem;
+      box-shadow: 0 20px 38px -8px rgba(61, 68, 65, 0.16), 0 6px 16px -4px rgba(163, 88, 43, 0.08);
+      padding: 0.35rem;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .tippy-box[data-theme~='autumn-sanctuary'][data-placement^='top'] > .tippy-arrow::before {
+      border-top-color: #dfd0b5;
+    }
+    .tippy-box[data-theme~='autumn-sanctuary'][data-placement^='bottom'] > .tippy-arrow::before {
+      border-bottom-color: #dfd0b5;
+    }
+
+    /* Highlight pulse when jumping to a transcript line */
+    @keyframes gentleGlow {
+      0% { background-color: rgba(226, 176, 134, 0.45); transform: scale(1.005); }
+      50% { background-color: rgba(165, 191, 177, 0.38); }
+      100% { background-color: transparent; transform: scale(1); }
+    }
+    .turn-highlight-flash {
+      animation: gentleGlow 2.8s ease-out;
+    }
+
+    @media print {
+      .no-print, #autumn-breeze-canvas { display: none !important; }
+      body { background: #fff !important; }
+      .sanctuary-card, .sanctuary-subcard { box-shadow: none !important; border: 1px solid #ccc !important; }
+    }
+  </style>
+</head>
+<body data-theme="kensington" class="font-sans antialiased min-h-screen selection:bg-autumn-200 selection:text-slatewarm-900 relative">
+
+  <!-- CALMING AUTUMN BREEZE CANVAS OVERLAY -->
+  <canvas id="autumn-breeze-canvas" class="fixed inset-0 pointer-events-none z-20 opacity-80"></canvas>
+
+  <!-- STICKY PEACEFUL NAVIGATION & ATMOSPHERE BAR -->
+  <header class="sticky top-0 z-40 border-b border-[#e6decb]/90 bg-[#fbf9f5]/85 backdrop-blur-md no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div id="brand-initial" class="w-10 h-10 rounded-2xl bg-gradient-to-br from-sage-600 via-sage-500 to-autumn-500 flex items-center justify-center text-white font-serif text-xl font-bold shadow-sm">
+          D
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span id="brand-title" class="font-serif font-bold text-lg sm:text-xl tracking-tight text-slatewarm-900">Diego's Peaceful English Sanctuary</span>
+            <span id="brand-badge" class="hidden sm:inline-flex items-center gap-1 px-2.5 py-0.5 text-[11px] font-medium rounded-full bg-sage-100 text-sage-800 border border-sage-200">
+              Lesson 02 • The 16-Second Pitch, Economic Debate, Two Truths and a Lie & Game of Life
+            </span>
+          </div>
+          <p id="brand-subtitle" class="text-[11px] text-stone-500 hidden md:block">A calm, tidy space with your corrected lesson transcript, timestamps, and flagged vocabulary</p>
+        </div>
+      </div>
+
+      <!-- Calming Atmosphere Controls -->
+      <div class="flex flex-wrap items-center gap-2">
+        <div class="flex items-center gap-1.5 bg-white/90 border border-[#dfd0b5] rounded-xl px-2.5 py-1 shadow-sm">
+          <button id="soundscape-btn" onclick="toggleSoundscape()" class="flex items-center gap-1.5 text-xs font-semibold text-sage-700 hover:text-sage-900 transition px-1.5 py-0.5 rounded-lg">
+            <i data-lucide="wind" class="w-3.5 h-3.5 text-autumn-600"></i>
+            <span id="soundscape-label">London Breeze Audio: Off</span>
+          </button>
+          <select id="soundscape-preset" onchange="changeSoundscapePreset(this.value)" class="text-[11px] bg-parchment-50 border border-parchment-200 rounded-lg px-1.5 py-0.5 text-stone-700 focus:outline-none">
+            <option value="breeze">🍂 Kensington Breeze</option>
+            <option value="rain">🌧️ Soft London Rain</option>
+            <option value="study">🕯️ Warm Study Hearth</option>
+          </select>
+          <input id="soundscape-volume" type="range" min="0.05" max="0.6" step="0.05" value="0.22" oninput="updateSoundscapeVolume(this.value)" class="w-14 accent-sage-600 cursor-pointer hidden sm:block" />
+        </div>
+
+        <button id="leaves-toggle-btn" onclick="cycleLeafBreeze()" class="px-2.5 py-1.5 rounded-xl bg-white/90 hover:bg-autumn-50 border border-[#dfd0b5] text-xs font-medium text-stone-700 flex items-center gap-1.5 shadow-sm transition">
+          <i data-lucide="leaf" class="w-3.5 h-3.5 text-autumn-600"></i>
+          <span id="leaves-label" class="hidden sm:inline">Leaves: Gentle</span>
+        </button>
+
+        <div class="flex items-center gap-1 bg-white/90 border border-[#dfd0b5] rounded-xl px-2 py-1 shadow-sm text-xs">
+          <i data-lucide="volume-2" class="w-3.5 h-3.5 text-sage-600"></i>
+          <button onclick="setVoiceRate(0.85)" id="rate-slow" class="px-1.5 py-0.5 rounded-md text-[11px] text-stone-600 hover:bg-parchment-100 transition">0.85×</button>
+          <button onclick="setVoiceRate(1.0)" id="rate-normal" class="px-1.5 py-0.5 rounded-md text-[11px] bg-sage-600 text-white font-semibold transition">UK 1×</button>
+        </div>
+
+        <div class="hidden lg:flex items-center gap-1 bg-white/90 border border-[#dfd0b5] rounded-xl p-1 text-[11px] shadow-sm">
+          <button onclick="setThemeMood('kensington')" id="theme-kensington" class="px-2 py-0.5 rounded-lg bg-autumn-100 text-autumn-800 font-semibold transition">Bath Stone</button>
+          <button onclick="setThemeMood('winchester')" id="theme-winchester" class="px-2 py-0.5 rounded-lg text-stone-600 hover:text-stone-900 transition">Winchester Mist</button>
+          <button onclick="setThemeMood('twilight')" id="theme-twilight" class="px-2 py-0.5 rounded-lg text-stone-600 hover:text-stone-900 transition">Warm Study</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTAINER -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-7 space-y-7 relative z-10">
+
+    <!-- HERO BANNER -->
+    <section class="sanctuary-card rounded-3xl p-6 sm:p-9 relative overflow-hidden">
+      <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-7 items-center">
+        <div class="lg:col-span-8 space-y-3.5">
+          <div id="hero-meta-pill" class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-sage-100/90 border border-sage-200 text-sage-800 text-xs font-medium"></div>
+          <h1 id="hero-heading" class="font-serif text-3xl sm:text-4xl lg:text-[2.65rem] font-bold text-slatewarm-900 leading-[1.16]"></h1>
+          <p id="hero-intro" class="text-stone-600 text-sm sm:text-base leading-relaxed max-w-3xl"></p>
+        </div>
+
+        <div class="lg:col-span-4 grid grid-cols-2 gap-3">
+          <div onclick="switchTab('transcript')" class="cursor-pointer p-4 rounded-2xl bg-parchment-50/95 border border-parchment-300 hover:border-autumn-400 transition shadow-sm">
+            <div class="text-[11px] font-mono font-semibold uppercase text-autumn-700" id="stat-duration">Full Dialogue Log</div>
+            <div class="font-serif font-bold text-slatewarm-900 text-lg mt-0.5">Full Transcript</div>
+            <p class="text-[11px] text-stone-600 mt-0.5">Every turn tidied with inline vocab & timestamps</p>
+          </div>
+          <div onclick="switchTab('vocab')" class="cursor-pointer p-4 rounded-2xl bg-sage-50/95 border border-sage-200 hover:border-sage-400 transition shadow-sm">
+            <div class="text-[11px] font-mono font-semibold uppercase text-sage-700" id="stat-vocab-count">52 Items</div>
+            <div class="font-serif font-bold text-slatewarm-900 text-lg mt-0.5">Vocabulary & Idioms</div>
+            <p class="text-[11px] text-stone-600 mt-0.5">B2–C2 words, UK audio & Spanish equivalents</p>
+          </div>
+          <div onclick="switchTab('fixes')" class="cursor-pointer p-4 rounded-2xl bg-autumn-50/95 border border-autumn-200 hover:border-autumn-400 transition shadow-sm">
+            <div class="text-[11px] font-mono font-semibold uppercase text-autumn-700" id="stat-fixes-count">12 Fixes</div>
+            <div class="font-serif font-bold text-slatewarm-900 text-lg mt-0.5">Note-Taker Fixes</div>
+            <p class="text-[11px] text-stone-600 mt-0.5">Sorted speech-to-text errors & 6 phrasing polishes</p>
+          </div>
+          <div onclick="switchTab('places')" class="cursor-pointer p-4 rounded-2xl bg-parchment-50/95 border border-parchment-300 hover:border-sage-400 transition shadow-sm">
+            <div class="text-[11px] font-mono font-semibold uppercase text-sage-700">Masterclass</div>
+            <div class="font-serif font-bold text-slatewarm-900 text-lg mt-0.5">Topics & Practice</div>
+            <p class="text-[11px] text-stone-600 mt-0.5">Stage breakdowns, flashcards & quiz</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5-TAB NAVIGATION BAR -->
+    <nav class="sanctuary-card rounded-2xl p-2 flex flex-wrap items-center justify-between gap-2 no-print">
+      <div class="flex flex-wrap items-center gap-1.5 w-full sm:w-auto">
+        <button onclick="switchTab('transcript')" id="tab-btn-transcript" class="tab-btn flex-1 sm:flex-initial px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 bg-sage-700 text-white shadow-sm">
+          <i data-lucide="message-square-quote" class="w-4 h-4"></i>
+          <span>1. Lesson Transcript & Inline Vocab</span>
+        </button>
+        <button onclick="switchTab('vocab')" id="tab-btn-vocab" class="tab-btn flex-1 sm:flex-initial px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 text-stone-700 hover:bg-parchment-100">
+          <i data-lucide="book-marked" class="w-4 h-4 text-autumn-600"></i>
+          <span>2. Vocabulary Dictionary</span>
+        </button>
+        <button onclick="switchTab('fixes')" id="tab-btn-fixes" class="tab-btn flex-1 sm:flex-initial px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 text-stone-700 hover:bg-parchment-100">
+          <i data-lucide="sparkles" class="w-4 h-4 text-sage-600"></i>
+          <span>3. Note-Taker Fixes & Natural Strengths</span>
+        </button>
+        <button onclick="switchTab('places')" id="tab-btn-places" class="tab-btn flex-1 sm:flex-initial px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 text-stone-700 hover:bg-parchment-100">
+          <i data-lucide="landmark" class="w-4 h-4 text-autumn-600"></i>
+          <span>4. Masterclass Topics & Strategy</span>
+        </button>
+        <button onclick="switchTab('practice')" id="tab-btn-practice" class="tab-btn flex-1 sm:flex-initial px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 text-stone-700 hover:bg-parchment-100">
+          <i data-lucide="coffee" class="w-4 h-4 text-sage-600"></i>
+          <span>5. Peaceful Practice</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- TAB 1: FULL LESSON TRANSCRIPT -->
+    <section id="tab-panel-transcript" class="tab-panel space-y-6">
+      <div class="sanctuary-card rounded-3xl p-5 sm:p-6 space-y-4">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-[#e6decb] pb-4">
+          <div>
+            <span class="text-xs font-mono uppercase tracking-widest text-sage-700 font-semibold">Interactive Conversation Transcript</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slatewarm-900 mt-0.5">
+              Our Speaking Workshop — With Vocabulary Explained Right In Context
+            </h2>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <input id="transcript-search" type="text" oninput="filterTranscript()" placeholder="Search transcript or time..." class="px-3 py-1.5 rounded-xl bg-white border border-[#dfd0b5] text-xs text-stone-800 focus:outline-none w-48" />
+            <select id="speaker-filter" onchange="filterTranscript()" class="px-3 py-1.5 rounded-xl bg-white border border-[#dfd0b5] text-xs font-medium text-stone-700">
+              <option value="all">Both Speakers</option>
+              <option value="Jelena" id="opt-student-speaker">Jelena's Turns Only</option>
+              <option value="Louie">Louie Only</option>
+            </select>
+            <button onclick="toggleVocabHighlights()" id="btn-toggle-highlights" class="px-3 py-1.5 rounded-xl bg-autumn-100 text-autumn-800 border border-autumn-300 text-xs font-semibold">
+              <span>Vocab Highlights: On</span>
+            </button>
+            <button onclick="toggleAsrBadges()" id="btn-toggle-asr" class="px-3 py-1.5 rounded-xl bg-sage-100 text-sage-800 border border-sage-300 text-xs font-semibold">
+              <span>Note-Taker Fixes: Visible</span>
+            </button>
+          </div>
+        </div>
+        <div id="chapter-pills-bar" class="flex flex-wrap items-center gap-1.5 pt-1"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-8 space-y-4" id="transcript-stream-container"></div>
+        <aside class="lg:col-span-4 lg:sticky lg:top-20 space-y-4">
+          <div class="sanctuary-card rounded-3xl p-5 sm:p-6 border-t-4 border-t-autumn-500 space-y-4 shadow-sm" id="vocab-inspector-card">
+            <div class="flex items-center justify-between gap-2 border-b border-[#e6decb] pb-3">
+              <span class="text-[11px] font-mono uppercase tracking-widest text-autumn-700 font-semibold flex items-center gap-1.5">
+                <i data-lucide="sparkle" class="w-3.5 h-3.5"></i>
+                Vocabulary Spotlight
+              </span>
+              <span id="insp-time" class="px-2.5 py-0.5 rounded-full bg-parchment-100 border border-parchment-300 font-mono text-xs text-stone-700">🕒 00:00</span>
+            </div>
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <h3 id="insp-word" class="font-serif text-2xl sm:text-3xl font-bold text-slatewarm-900">Select a word</h3>
+                <button id="insp-audio-btn" onclick="speakWord('Welcome')" class="p-2.5 rounded-xl bg-sage-100 hover:bg-sage-200 text-sage-800 transition shrink-0">
+                  <i data-lucide="volume-2" class="w-4 h-4"></i>
+                </button>
+              </div>
+              <div class="flex flex-wrap items-center gap-2 mt-1.5">
+                <span id="insp-ipa" class="text-xs font-mono text-stone-500"></span>
+                <span id="insp-pos" class="px-2 py-0.5 text-[11px] rounded-md bg-parchment-100 text-stone-700 font-medium"></span>
+                <span id="insp-level" class="px-2 py-0.5 text-[11px] rounded-md bg-autumn-100 text-autumn-800 font-mono font-semibold"></span>
+              </div>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-parchment-50 border border-parchment-200 space-y-1">
+              <div class="text-[11px] font-mono uppercase tracking-wider text-stone-500">Meaning & Nuance</div>
+              <p id="insp-def" class="text-xs sm:text-sm text-slatewarm-800 leading-relaxed"></p>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-sage-50/80 border border-sage-200 space-y-1">
+              <div class="text-[11px] font-mono uppercase tracking-wider text-sage-700">How It Was Used in Our Lesson</div>
+              <p id="insp-quote" class="text-xs italic text-stone-700 leading-relaxed"></p>
+            </div>
+            <div class="flex items-center justify-between pt-1 text-xs border-t border-[#e6decb]">
+              <span class="text-stone-500" id="insp-l1-label">🇪🇸 Conexión en español:</span>
+              <span id="insp-l1" class="font-semibold text-sage-800"></span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- TAB 2: VOCABULARY DICTIONARY -->
+    <section id="tab-panel-vocab" class="tab-panel hidden space-y-6">
+      <div class="sanctuary-card rounded-3xl p-6 sm:p-8 space-y-5">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-[#e6decb] pb-5">
+          <div>
+            <span class="text-xs font-mono uppercase tracking-widest text-autumn-700 font-semibold">Timestamped Lexicon</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slatewarm-900 mt-1">Vocabulary, Idioms & Expressions</h2>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <input id="vocab-search" type="text" oninput="renderVocabGrid()" placeholder="Search word, meaning, time..." class="px-3 py-2 rounded-xl bg-white border border-[#dfd0b5] text-xs text-stone-800 w-52" />
+            <select id="vocab-level-filter" onchange="renderVocabGrid()" class="px-3 py-2 rounded-xl bg-white border border-[#dfd0b5] text-xs font-medium text-stone-700">
+              <option value="all">All Levels (B2–C2)</option>
+              <option value="C2">C2 Mastery</option>
+              <option value="C1">C1 Advanced</option>
+              <option value="B2">B2 Upper-Intermediate</option>
+            </select>
+          </div>
+        </div>
+        <div id="vocab-cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 pt-2"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: NOTE-TAKER FIXES & GENTLE NOTES -->
+    <section id="tab-panel-fixes" class="tab-panel hidden space-y-6">
+      <div class="sanctuary-card rounded-3xl p-6 sm:p-8 space-y-6">
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slatewarm-900">Your Natural Strengths & Gentle Phrasing Polishes</h2>
+        <div class="p-5 rounded-2xl bg-sage-50/90 border border-sage-200 space-y-3">
+          <div class="font-serif font-bold text-xl text-sage-800">Expressions You Used Naturally & Accurately Today</div>
+          <div id="student-strengths-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="gentle-polishes-grid"></div>
+      </div>
+
+      <div class="sanctuary-card rounded-3xl p-6 sm:p-8 space-y-5">
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slatewarm-900">How We Sorted Out the Automated Note-Taker's Spelling Mistakes</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" id="asr-fixes-grid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: MASTERCLASS TOPICS -->
+    <section id="tab-panel-places" class="tab-panel hidden space-y-6">
+      <div class="sanctuary-card rounded-3xl p-6 sm:p-8 space-y-6">
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slatewarm-900">Masterclass Frameworks & Strategic Breakdowns</h2>
+        <div id="cultural-places-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- TAB 5: PEACEFUL PRACTICE -->
+    <section id="tab-panel-practice" class="tab-panel hidden space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-6 sanctuary-card rounded-3xl p-6 sm:p-8 space-y-5 flex flex-col justify-between">
+          <div class="flex items-center justify-between">
+            <h3 class="font-serif text-2xl font-bold text-slatewarm-900">Gentle Vocabulary Flashcards</h3>
+            <span id="fc-counter" class="text-xs font-mono text-stone-500">Card 1</span>
+          </div>
+          <div onclick="flipFlashcard()" class="cursor-pointer sanctuary-subcard rounded-2xl p-7 min-h-[240px] flex flex-col items-center justify-center text-center space-y-3 border-2 border-[#dfd0b5] hover:border-autumn-400 transition select-none">
+            <span id="fc-badge" class="px-2.5 py-0.5 rounded-full bg-autumn-100 text-autumn-800 text-[11px] font-mono"></span>
+            <h4 id="fc-front-title" class="font-serif text-3xl font-bold text-slatewarm-900"></h4>
+            <p id="fc-sub" class="text-xs sm:text-sm text-stone-600 max-w-md leading-relaxed"></p>
+            <div id="fc-back-details" class="hidden space-y-2 pt-2 border-t border-parchment-200 w-full">
+              <p id="fc-quote" class="text-xs italic text-sage-800"></p>
+              <p id="fc-l1" class="text-xs font-semibold text-autumn-700"></p>
+            </div>
+          </div>
+          <div class="flex items-center justify-between gap-2 pt-2">
+            <button onclick="prevFlashcard()" class="px-4 py-2 rounded-xl bg-parchment-100 hover:bg-parchment-200 text-xs font-semibold text-stone-700 transition">← Previous</button>
+            <button onclick="speakCurrentFlashcard()" class="px-4 py-2 rounded-xl bg-sage-100 hover:bg-sage-200 text-xs font-semibold text-sage-800 transition">🔊 Listen (UK)</button>
+            <button onclick="nextFlashcard()" class="px-4 py-2 rounded-xl bg-sage-700 hover:bg-sage-800 text-xs font-semibold text-white transition">Next →</button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 sanctuary-card rounded-3xl p-6 sm:p-8 space-y-5">
+          <div class="flex items-center justify-between">
+            <h3 class="font-serif text-2xl font-bold text-slatewarm-900">Match the Concept to Our Lesson</h3>
+            <span id="quiz-score-badge" class="px-3 py-1 rounded-full bg-sage-100 text-sage-800 text-xs font-mono font-semibold">0 Completed</span>
+          </div>
+          <div id="quiz-container" class="space-y-4 max-h-[420px] overflow-y-auto pr-1"></div>
+        </div>
+      </div>
+
+      <!-- 3 Thoughtful Conversation Prompts -->
+      <div class="sanctuary-card rounded-3xl p-6 sm:p-8 space-y-4">
+        <div class="flex items-center gap-2 text-autumn-800 font-serif font-bold text-2xl">
+          <i data-lucide="coffee" class="w-5 h-5 text-autumn-600"></i>
+          <span>3 Thoughtful Conversation Prompts for Jelena (For Next Lesson)</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+          <div class="sanctuary-subcard rounded-2xl p-5 space-y-2 border-l-4 border-l-sage-500">
+            <span class="text-[11px] font-mono uppercase text-sage-700 font-semibold">Prompt 01 • The 16-Second Elevator Pitch</span>
+            <h4 class="font-serif font-bold text-lg text-slatewarm-900">Concise Persuasion Under Pressure</h4>
+            <p class="text-stone-600 leading-relaxed">
+              Pick a workplace proposal, audio tech upgrade, or public policy idea. Set a 16-second timer and pitch your argument directly, anchoring your points around tangible citizen impact (quality of life), concrete actions, and measurable outcomes.
+            </p>
+          </div>
+          <div class="sanctuary-subcard rounded-2xl p-5 space-y-2 border-l-4 border-l-autumn-500">
+            <span class="text-[11px] font-mono uppercase text-autumn-700 font-semibold">Prompt 02 • Conceptual Nuance</span>
+            <h4 class="font-serif font-bold text-lg text-slatewarm-900">Distinguishing Near-Synonyms</h4>
+            <p class="text-stone-600 leading-relaxed">
+              Practice explaining the delicate boundary between two related philosophical or emotional states without using their direct names (e.g., <em>Knowledge</em> vs. <em>Wisdom</em>, <em>Ambition</em> vs. <em>Contentment</em>, or <em>Love</em> vs. <em>Attachment</em>). Highlight who benefits and where superficiality ends.
+            </p>
+          </div>
+          <div class="sanctuary-subcard rounded-2xl p-5 space-y-2 border-l-4 border-l-sage-500">
+            <span class="text-[11px] font-mono uppercase text-sage-700 font-semibold">Prompt 03 • Storytelling with Suspense</span>
+            <h4 class="font-serif font-bold text-lg text-slatewarm-900">The Strategic Narrative Twist</h4>
+            <p class="text-stone-600 leading-relaxed">
+              Recount a surprising real-life experience (such as your Mallorca wedding encounter or meeting FC Barcelona staff). Structure your narrative so that the surprising identity or unexpected outcome is withheld until the very last sentence to build maximum curiosity.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    const LESSON_CONFIG = {
+      studentName: "Jelena",
+      lessonNumber: "Lesson 04 (Latest)",
+      lessonDate: "November 28, 2026",
+      lessonSubtitle: "Full 57.6-Min Deck Walkthrough \u2022 Le Grand Spa Pairings, Origin Story & 3D Personal Roadmap",
+      l1FlagAndLabel: "\ud83c\udf0d Executive & Hospitality Nuance:",
+      heroHeadingHtml: `Welcome, Jelena — Your <span class="text-autumn-700 italic font-semibold">Peaceful Sanctuary</span> for English Reflection`,
+      heroIntroText: "Here is your complete, timestamped transcript from Saturday, November 28, 2026 (57.6 min) \u2014 featuring your live Le Grand Bellevue slide walkthrough, the 'DNA vs. Blood vs. S-Drive' 3-liner, your powerful pharmacy-to-Alps origin story, and your interactive Three.js 3D Personal Roadmap right below.",
+      defaultSpotlightKey: "preemptive"
+    };
+
+    const VOCAB_DB = {
+  "baseline": {
+    "word": "baseline",
+    "ipa": "/ˈbeɪs.laɪn/",
+    "pos": "noun",
+    "level": "C1",
+    "cat": "work",
+    "def": "A clear starting reference point used to measure personal progress and tailor an intervention.",
+    "quote": "Jelena (01:55): \"So that I have a professional wellness baseline to work around.\"",
+    "l1": "исходный уровень / точка отсчёта",
+    "turnId": "turn-18",
+    "time": "01:55"
+  },
+  "middle_ground": {
+    "word": "middle ground",
+    "ipa": "/ˈmɪd.əl ɡraʊnd/",
+    "pos": "noun phrase",
+    "level": "C1",
+    "cat": "abstract",
+    "def": "A balanced position between two extremes that combines the strengths of both.",
+    "quote": "Jelena (02:35): \"I'm trying to find a middle ground between a spa and a medical practice.\"",
+    "l1": "золотая середина / баланс",
+    "turnId": "turn-20",
+    "time": "02:35"
+  },
+  "brisk": {
+    "word": "brisk",
+    "ipa": "/brɪsk/",
+    "pos": "adjective",
+    "level": "C1",
+    "cat": "emotions",
+    "def": " pleasantly cold, crisp, fresh, and invigorating (especially mountain air).",
+    "quote": "Louie (05:46): \"But I love that feeling when you feel brisk, you feel very brisk.\"",
+    "l1": "бодрящий, свежий (горный воздух)",
+    "turnId": "turn-29",
+    "time": "05:46"
+  },
+  "determine": {
+    "word": "determine",
+    "ipa": "/dɪˈtɜː.mɪn/",
+    "pos": "verb",
+    "level": "B2",
+    "cat": "work",
+    "def": "To establish or decide decisively which course of action or treatment fits best.",
+    "quote": "Louie (12:03): \"The results of which will determine which services we target.\"",
+    "l1": "определять / обуславливать",
+    "turnId": "turn-47",
+    "time": "12:03"
+  },
+  "reshape": {
+    "word": "reshape",
+    "ipa": "/ˌriːˈʃeɪp/",
+    "pos": "verb",
+    "level": "C1",
+    "cat": "work",
+    "def": "To structure or organize raw data into a new, meaningful client-ready framework.",
+    "quote": "Jelena (13:40): \"My job is to take this data and reshape it in many different ways... into five pillars of longevity.\"",
+    "l1": "трансформировать / перестраивать",
+    "turnId": "turn-54",
+    "time": "13:40"
+  },
+  "tonicity": {
+    "word": "tonicity",
+    "ipa": "/təˈnɪs.ə.ti/",
+    "pos": "noun",
+    "level": "C2",
+    "cat": "work",
+    "def": "Healthy tone, firmness, and resilient tension of skin and muscle tissue.",
+    "quote": "Jelena (16:46): \"Specific biomarkers are impacting skin cell renewal, muscle support, tonicity, firmness, and elasticity.\"",
+    "l1": "тонус (кожи и мышц)",
+    "turnId": "turn-62",
+    "time": "16:46"
+  },
+  "inflammation": {
+    "word": "inflammation",
+    "ipa": "/ˌɪn.fləˈmeɪ.ʃən/",
+    "pos": "noun",
+    "level": "C1",
+    "cat": "work",
+    "def": "The body's internal stress or immune reaction to dietary or environmental triggers.",
+    "quote": "Jelena (18:46): \"It can see food that causes inflammation...\"",
+    "l1": "воспаление",
+    "turnId": "turn-72",
+    "time": "18:46"
+  },
+  "precursor": {
+    "word": "precursor",
+    "ipa": "/ˌpriːˈkɜː.sər/",
+    "pos": "noun",
+    "level": "C2",
+    "cat": "abstract",
+    "def": "A pioneer or forerunner that comes before and paves the way for a new scientific field.",
+    "quote": "Jelena (26:41): \"I like his studies, and he was the precursor of epigenetics.\"",
+    "l1": "предшественник / пионер направления",
+    "turnId": "turn-92",
+    "time": "26:41"
+  },
+  "preemptive": {
+    "word": "preemptive",
+    "ipa": "/priˈemp.tɪv/",
+    "pos": "adjective",
+    "level": "C2",
+    "cat": "work",
+    "def": "Taken early in advance to prevent an issue before symptoms appear; proactive.",
+    "quote": "Louie (29:35): \"It's about being early, being preemptive care... It gives you early warning.\"",
+    "l1": "упреждающий / профилактический",
+    "turnId": "turn-99",
+    "time": "29:35"
+  },
+  "bespoke": {
+    "word": "bespoke",
+    "ipa": "/bɪˈspəʊk/",
+    "pos": "adjective",
+    "level": "C1",
+    "cat": "work",
+    "def": "Custom-crafted for one specific individual rather than off-the-shelf or generic.",
+    "quote": "Jelena (34:32): \"It's not a generic document... to go deeper and to make it bespoke, these two components must work together.\"",
+    "l1": "индивидуальный / созданный на заказ",
+    "turnId": "turn-120",
+    "time": "34:32"
+  },
+  "anticipation": {
+    "word": "anticipation",
+    "ipa": "/ænˌtɪs.ɪˈpeɪ.ʃən/",
+    "pos": "noun",
+    "level": "C1",
+    "cat": "work",
+    "def": "Sensing and fulfilling a luxury guest's unspoken wishes before they have to ask.",
+    "quote": "Jelena (37:48): \"Because in five-star hotels, it's all about anticipation.\"",
+    "l1": "предвосхищение ожиданий гостя",
+    "turnId": "turn-124",
+    "time": "37:48"
+  },
+  "specialist": {
+    "word": "specialist",
+    "ipa": "/ˈspeʃ.əl.ɪst/",
+    "pos": "noun",
+    "level": "B2",
+    "cat": "work",
+    "def": "An authoritative professional with dedicated training and expertise in a specific discipline.",
+    "quote": "Jelena (46:37): \"My name is Jelena. I am a specialist from the Integrative Nutrition Health Coaching Academy in New York.\"",
+    "l1": "профильный специалист / эксперт",
+    "turnId": "turn-149",
+    "time": "46:09"
+  },
+  "persistent": {
+    "word": "persistent",
+    "ipa": "/pəˈsɪs.tənt/",
+    "pos": "adjective",
+    "level": "C1",
+    "cat": "emotions",
+    "def": "Steadfastly continuing toward a goal despite severe obstacles or recovery challenges.",
+    "quote": "Jelena (52:00): \"I was so persistent and determined to finish them that during my recovery... I was sitting and studying.\"",
+    "l1": "настойчивый / целеустремлённый",
+    "turnId": "turn-172",
+    "time": "52:00"
+  },
+  "origin": {
+    "word": "origin",
+    "ipa": "/ˈɒr.ɪ.dʒɪn/",
+    "pos": "noun",
+    "level": "B2",
+    "cat": "abstract",
+    "def": "Where a person's mission began — the personal story that builds human trust.",
+    "quote": "Louie (53:52): \"I loved your origin story... Earlier on, it's better in the presentation so they warm to you quicker.\"",
+    "l1": "история становления / истоки",
+    "turnId": "turn-175",
+    "time": "53:52"
+  }
+};
+    const TRANSCRIPT_TURNS = [
+  {
+    "id": "turn-1",
+    "chapterId": "chap-1",
+    "chapterTitle": "Chapter I • Digital Wellness Concierge & Tally Baseline (00:00)",
+    "speaker": "Louie",
+    "time": "00:00",
+    "html": "Hello there, how are you doing today?"
+  },
+  {
+    "id": "turn-2",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "00:01",
+    "html": "Hello, good, and you?"
+  },
+  {
+    "id": "turn-3",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "00:03",
+    "html": "Very good, thank you very much for sending me the presentation. Fantastic, by the way, absolutely..."
+  },
+  {
+    "id": "turn-4",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "00:09",
+    "html": "Yes, thank you."
+  },
+  {
+    "id": "turn-5",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "00:10",
+    "html": "Yes, you did send something over at little to quarter two. I'm just going to have a quick look because that's one thing I haven't seen. Sorry, I was just still looking at the..."
+  },
+  {
+    "id": "turn-6",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "00:23",
+    "html": "Yes, of course, have a look."
+  },
+  {
+    "id": "turn-7",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "00:25",
+    "html": "Thank you very much, but how are..."
+  },
+  {
+    "id": "turn-8",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "00:25",
+    "html": "Yes..."
+  },
+  {
+    "id": "turn-9",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "00:27",
+    "html": "You today? How, doing wellm..."
+  },
+  {
+    "id": "turn-10",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "00:29",
+    "html": "Good, thank you, very energized. I worked late last night on this because my week was very busy, which was good. I do two things. I do real estate in Gstaad part-time <span class=\"asr-fix-pill\" title=\"The automated note-taker misheard the Swiss Alpine resort village Gstaad as 'Inksad'.\">✨ Fixed: \"I do real estate in Gstaad part-time\" (note-taker: \"I do real estate in Inksad, part-time\")</span>, and I do my thing. So it was full hand, half handful. [Laughter]..."
+  },
+  {
+    "id": "turn-11",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "00:54",
+    "html": "Well, it shows what you did, it's so much, it's great, it's absolutely great, and I'll... So this is the questionnaire. Sorry, just the tally questionnaire."
+  },
+  {
+    "id": "turn-12",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "01:09",
+    "html": "Yes, no problem. Take your minutes, because there are twelve minutes to do that, and some questions are mandatory, so if you want to fill in, or we can... Or you can have a look at the next session, really, because..."
+  },
+  {
+    "id": "turn-13",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "01:31",
+    "html": "Yes."
+  },
+  {
+    "id": "turn-14",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "01:31",
+    "html": "No worries. Yeah, maybe it's better."
+  },
+  {
+    "id": "turn-15",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "01:34",
+    "html": "Okay, I see..."
+  },
+  {
+    "id": "turn-16",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "01:37",
+    "html": "Yeah..."
+  },
+  {
+    "id": "turn-17",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "01:37",
+    "html": "I'm just seeing the fantastic discovery. I'm not going to do it, I'm just seeing it. Okay. So just to let you know. Okay. Looking at the questionnaire. How do you feel about the questionnaire?"
+  },
+  {
+    "id": "turn-18",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "01:55",
+    "html": "Well, the main purpose of this questionnaire is to find out about a person's lifestyle, diet, personal goals, as well as their current levels of energy and stress. So that I have a professional wellness <span class=\"vocab-mark\" data-vkey=\"baseline\" onclick=\"inspectVocab('baseline')\">baseline</span> to work around."
+  },
+  {
+    "id": "turn-19",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "02:35",
+    "html": "Yes."
+  },
+  {
+    "id": "turn-20",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "02:35",
+    "html": "So that's why this questionnaire has been specifically created based on epigenetic testing. So it could sound very dry and medical because... Excuse me, my friend, but I'm asking questions about people's... Yes, you will see it later. So the... What did you mention earlier? We can make them feel something. I was thinking about it for a week because, of course, a book can make you feel something because I experienced that. This questionnaire has very... It's like you go to the... I'm trying to find a <span class=\"vocab-mark\" data-vkey=\"middle_ground\" onclick=\"inspectVocab('middle_ground')\">middle ground</span> between a spa and a medical practice because the intention of this is not to take them to another world as so to say but to have clear indicators of where they stand with their wellness goals. Because then I can really have an idea and work towards improving that. This is the purpose of this questionnaire, but if you think that we can improve it, I'm open to suggestions."
+  },
+  {
+    "id": "turn-21",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "04:10",
+    "html": "Let me just have a look. I'm just going to take this URL and then put it into my workflow..."
+  },
+  {
+    "id": "turn-22",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "04:20",
+    "html": "Yes."
+  },
+  {
+    "id": "turn-23",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "04:20",
+    "html": "And I'll let it work, okay?"
+  },
+  {
+    "id": "turn-24",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "04:25",
+    "html": "What time is it? Where are you based? In Vietnam, what time is it?"
+  },
+  {
+    "id": "turn-25",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "04:30",
+    "html": "It's 03:00 in the afternoon."
+  },
+  {
+    "id": "turn-26",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "04:33",
+    "html": "Okay."
+  },
+  {
+    "id": "turn-27",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "04:34",
+    "html": "It's lovely today, absolutely lovely. The palm trees look very nice. It's cold, but it's... Actually, what is the temperature? I'm just going to see if I can extract the programming code out of it. Please."
+  },
+  {
+    "id": "turn-28",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "04:57",
+    "html": "Yes, you can. There is a way. Yeah, it's made quite professionally. I did extract... I don't remember now how, but you there is a way to... What I wanted to tell you is that it's minus eight in Switzerland. I live on 1100. So I live in the mountains. Our summer is shorter, it's a little bit colder, it's hot, and then it gets colder. Mornings are very fresh, and then it goes very hot, and then evenings are cooler. So still, if it's summer, you still have to wear some extra clothing."
+  },
+  {
+    "id": "turn-29",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "05:46",
+    "html": "But I love that feeling when you feel <span class=\"vocab-mark\" data-vkey=\"brisk\" onclick=\"inspectVocab('brisk')\">brisk</span>, you feel very brisk..."
+  },
+  {
+    "id": "turn-30",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "05:50",
+    "html": "You do."
+  },
+  {
+    "id": "turn-31",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "05:50",
+    "html": "It's very nice. Yes..."
+  },
+  {
+    "id": "turn-32",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "05:51",
+    "html": "I quite like it too. I quite like it too."
+  },
+  {
+    "id": "turn-33",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "05:54",
+    "html": "I'm cold right now, I'm cold. I thought it was 20 degrees, it's 27 degrees, and I feel cold. Yeah, okay, so..."
+  },
+  {
+    "id": "turn-34",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "06:09",
+    "html": "Yes."
+  },
+  {
+    "id": "turn-35",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "06:10",
+    "html": "The questionnaire can do something with that. Okay, I like what you said. We have to do it in the right way. We want the right messaging across for it. So thank you very much for giving it to me. So now I will take some time. That will take longer than today. Plus, it will..."
+  },
+  {
+    "id": "turn-36",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "06:33",
+    "html": "Fine."
+  },
+  {
+    "id": "turn-37",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "06:33",
+    "html": "Waste our time here as well. But I will think about it and do some research and see how I can present something to you. I'll look at three things, and I'll see if you like them. If you don't like them, it's absolutely fine. Or if you want to take some aspects, it's fine. I'll have a think and have a look as well."
+  },
+  {
+    "id": "turn-38",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "06:56",
+    "html": "Okay, thank you very much. Yes, thank you."
+  },
+  {
+    "id": "turn-39",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "06:58",
+    "html": "No problem at all. Okay. But going back to the actual presentation."
+  },
+  {
+    "id": "turn-40",
+    "chapterId": "chap-2",
+    "chapterTitle": "Chapter II • Gstaad 'Come Up, Slow Down' & Le Grand Spa Pairings (07:05)",
+    "speaker": "Jelena",
+    "time": "07:05",
+    "html": "Yes."
+  },
+  {
+    "id": "turn-41",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "07:05",
+    "html": "The d the words I put that. Hold out. Okay."
+  },
+  {
+    "id": "turn-42",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "07:12",
+    "html": "So I have used many advices from our last presentation, which is color coding, which are many sentences that have been created by you and improved. So I would like to... Because stat is very special. They say, \"Come up to 1,100 to slow down.\" Because it's a small village. It's a 9,000-people village. That's the slogan for Gstaad: 'Come up — slow down.' <span class=\"asr-fix-pill\" title=\"Gstaad's famous official destination motto at 1,100 metres.\">✨ Fixed: \"That's the slogan for Gstaad: 'Come up — slow down.'\" (note-taker: \"That's the slogan for stat. Come up, slow down.\")</span> So it would be fun, I think, to use this finally on a spa and ski break in Gstaad <span class=\"asr-fix-pill\" title=\"Speech-to-text blended 'spa and ski break in Gstaad' into 'spine and skin breaking stat'.\">✨ Fixed: \"finally on a spa and ski break in Gstaad\" (note-taker: \"finally as a spine and skin breaking stat\")</span>. Finally, you have time to sleep, relax, and wind down. Then Monday arrives. That feeling has gone. So I don't know what you think about it, but I quite like that."
+  },
+  {
+    "id": "turn-43",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "08:08",
+    "html": "It's lovely, it's really nice."
+  },
+  {
+    "id": "turn-44",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "08:10",
+    "html": "Then I go to the sentence that explains about the method. Then we move on to the journey. So the most important... Because some people will say, \"I'm staying only two nights.\" We would like to show them that your journey continues beyond the checkout. So we are comparing how we pose, rest, and then the plan that takes home. Then we move on to what the method offers. Page 4. So in three different segments. We go with a digital wellness questionnaire, which you received, and then we move on to epigenetic testing. Then the method provides a consultation which brings together the digital wellness and epigenetic testing together. Then I explain a little bit about digital wellness concierge, how it works, and how the questionnaire... My normal private client questionnaire is a little bit different. So I would like to appoint that specifically. I designed a questionnaire which is related to Bellevue guests. So we are finding out when they are staying, how long, which treatments they are interested in, what their wellness goals are. Then, having that information, I can already structure the results of the epigenetic testing towards integration with Legrand Bellevue spa treatments. Then I will move on to say to talk about epigenetic wellness assessment. How it works. So how the S Drive works. SL drive technology, biotechnology works. So that is available from 2008 in 64 different countries. 800 tests have been taken so far in Switzerland. It's pretty new. Available in 17 cantons. Although in Berne, it's number two. I am number two. It's a privilege to have it at Legrand PAC to be able to deliver it to Legrand PAC clients. So how it's done? We collect a hair strength simply with no needles involved. The scanner is intelligent. Tesla coil drives which read the frequency of her follicle. Then it transmits data to the main server in Hamburg, digitizes it, and comes back in a form of digitized data against 800 variables, comes back in the form of 96 indicators, and the report of ten different chapters depending on which report we are looking at. Now I would like to show you which report we will be using and how we will be integrating this with the SPAR treatments. So we will be using two reports, particularly which data will be formed, which results of data will be formed into a particular path. Do you understand me?"
+  },
+  {
+    "id": "turn-45",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "11:57",
+    "html": "Yeah, the results... I'm just thinking about the..."
+  },
+  {
+    "id": "turn-46",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "12:03",
+    "html": "Yes."
+  },
+  {
+    "id": "turn-47",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "12:03",
+    "html": "Results of which... So for example, the results of which will <span class=\"vocab-mark\" data-vkey=\"determine\" onclick=\"inspectVocab('determine')\">determine</span> which services... Okay, so I put it in the chat, and you'll get the notes as well after... Let me double-check. My note-taking is working very good. I fixed it. I had a problem yesterday. Yes, the results of which will determine... Okay. The results..."
+  },
+  {
+    "id": "turn-48",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "12:30",
+    "html": "Will <span class=\"vocab-mark\" data-vkey=\"determine\" onclick=\"inspectVocab('determine')\">determine</span>. I like this. It's very..."
+  },
+  {
+    "id": "turn-49",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "12:32",
+    "html": "Yeah..."
+  },
+  {
+    "id": "turn-50",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "12:32",
+    "html": "Professional. Okay, the results of which will <span class=\"vocab-mark\" data-vkey=\"determine\" onclick=\"inspectVocab('determine')\">determine</span> the particular... The results of which will determine the treatments which are specifically targeting."
+  },
+  {
+    "id": "turn-51",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "12:58",
+    "html": "Which specifically targeting. You can... Which <span class=\"vocab-mark\" data-vkey=\"determine\" onclick=\"inspectVocab('determine')\">determine</span>..."
+  },
+  {
+    "id": "turn-52",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "13:12",
+    "html": "Then I..."
+  },
+  {
+    "id": "turn-53",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "13:12",
+    "html": "How we talk... Yeah, how we target. So we can't say specifically, <span class=\"vocab-mark\" data-vkey=\"determine\" onclick=\"inspectVocab('determine')\">determine</span> specifically, we can't quite say that, so we can say the results of which and we're talking about the reports. So determine what you're trying to say here. Which service, which treatment you take."
+  },
+  {
+    "id": "turn-54",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "13:40",
+    "html": "So it's fantastic the way the reports are working of H.EP genetics because it comes in the form of raw data. So it shows vitamins, minerals, but it does not show what is related to... So my job is to take this data and <span class=\"vocab-mark\" data-vkey=\"reshape\" onclick=\"inspectVocab('reshape')\">reshape</span> it in many different ways in order to see how I can... For example, out of a wellness report, I can see, for example, if I can reshape the report in the form of five pillars of longevity. So then I use particular biomarkers to segment them in different categories and give and reshape this wellness report into this kind of report. So this is what I mean. That I can... Based on the results, I can specifically recommend the treatment."
+  },
+  {
+    "id": "turn-55",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "14:49",
+    "html": "Yes. So, yes, the key part of this is the introduction of you so you get the information. So the results of which that... I so it's you because you're the person who's going to do something. But these results..."
+  },
+  {
+    "id": "turn-56",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "15:07",
+    "html": "Yes."
+  },
+  {
+    "id": "turn-57",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "15:08",
+    "html": "So you. So now we can use the word I target. I specify."
+  },
+  {
+    "id": "turn-58",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "15:23",
+    "html": "Yes, it is better."
+  },
+  {
+    "id": "turn-59",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "15:24",
+    "html": "Yeah, okay, good."
+  },
+  {
+    "id": "turn-60",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "15:31",
+    "html": "So one more time. I'm okay with this report on this slide. I would like to introduce you to how we are going to connect Le Legrand Pa treatments based on the results of epigenetic reports. So by saying that a report will focus on nutrition, which will look at the vitamins, minerals, which is micro and micro cardiovascular system, immune, intestinal a stress-related team. So emotions and how we... Yes. Okay. I will explain that later. Then, based on that result, we can see what end the lens of guests stay. We can see what kind of treatments we are able to recommend them. That's it. No..."
+  },
+  {
+    "id": "turn-61",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "16:40",
+    "html": "Yes, that's good. Yeah, okay."
+  },
+  {
+    "id": "turn-62",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "16:46",
+    "html": "Okay, yeah, this was a bit... So this was a wellness report, which will be targeting recoveries such as... Okay. Upper body treatment, the stress facial yoga, etc., and then age management, which is targeting longevity. That is a top topic, a hot topic right now in the wellness industry. The beauty of my epigenetic device is that we can clearly see how BI specific biomarkers are impacting skin cell renewal, muscle support, <span class=\"vocab-mark\" data-vkey=\"tonicity\" onclick=\"inspectVocab('tonicity')\">tonicity</span>, firmness, and elasticity. Which, based on the results, we can specify, L-arginine-based treatments and advise the guest to nourish from the inside so that results are better from the outside using the treatments. Does it make sense?"
+  },
+  {
+    "id": "turn-63",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "18:09",
+    "html": "Yes, YP..."
+  },
+  {
+    "id": "turn-64",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "18:12",
+    "html": "Okay."
+  },
+  {
+    "id": "turn-65",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "18:12",
+    "html": "This is on the age management report, is that correct?"
+  },
+  {
+    "id": "turn-66",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "18:16",
+    "html": "Yes, age management report. Yeah..."
+  },
+  {
+    "id": "turn-67",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "18:21",
+    "html": "Are you the things you said, are they all present? So for example, in the report focuses on skin, cell renewal, muscle support, nutrition, and metabolic themes. Is there anything missing?"
+  },
+  {
+    "id": "turn-68",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "18:37",
+    "html": "Yes..."
+  },
+  {
+    "id": "turn-69",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "18:39",
+    "html": "From that list?"
+  },
+  {
+    "id": "turn-70",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "18:42",
+    "html": "I said many more."
+  },
+  {
+    "id": "turn-71",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "18:43",
+    "html": "Okay, no problem solve, okay, y..."
+  },
+  {
+    "id": "turn-72",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "18:46",
+    "html": "Yes. Right. Prevention starts with everyday choices. So in here, I'd like to present that this is specifically... Okay, prevention starts with everyday choices. So around the world, we're looking at the numbers which of the diseases which cause death to our population. To be quite transparent and clear, cardiovascular health is a number one cause. And the good news, with epigenetic testing by... At... Drive, I am able to see cardiovascular health, in particular, designated chapter, which has all the nutrients and vitamins which can power up your heart and skeletal muscle. Cancer and immune health. It's the second number two in the world, a cause of death. The good news is that the system my system can see the stress which impacts... It can see food that causes <span class=\"vocab-mark\" data-vkey=\"inflammation\" onclick=\"inspectVocab('inflammation')\">inflammation</span>, which is the first step to infection-related disease internally to develop and cause some beginning of inflammation. Plus, my system sees immunity, which is the second affected when we're looking at the cause when cancer begins to develop. So it's stress immunity and infection. So when these three together come and the person is simply weak to fight it. So my method has been designed in order to identify these causes early enough in order to prevent. The third hot topic at the moment is lipid metabolism, because that is very closely related to longevity. It's the way we process fatty acids because that will affect many more areas of our body, which are hormonal energy, immunity, I have to have a look, and many more. So there are six different... Of course, the most important is cardiovascular and brain, because this is what we need to read in time when we age for healthy lifespan. We must maintain our brain health and heart, which is the most important muscle in our body. So the next slide, I would like to speak about the biotechnology in a perspective of other tests. So DNA, we all know about DNA sequencing, and that's related to examining our past, what we have inherited from our ancestors. Blood test helps us to identify the biochemical state of our blood currently. It shows us exactly on the scale. So one to ten, for example, vitamin D is on level five and supposed to be on level ten. So we know, okay, something has to be improved, right? Where epigenetics is being programmed in a way that it doesn't show you every single indicator as a blood test, for example, vitamin B as I said, from five to ten, it doesn't show the scale, but it shows you particularly if there is an area in your body to be worked on that biomarker will be highlighted. Does it make sense?"
+  },
+  {
+    "id": "turn-73",
+    "chapterId": "chap-3",
+    "chapterTitle": "Chapter III • DNA vs. Blood vs. S-Drive & Beyond Darwin (22:20)",
+    "speaker": "Louie",
+    "time": "23:55",
+    "html": "I'm just thinking about, to be worked on, what needs to be done, what, to be worked on. Okay, let me think about that, but yeah, that makes sense. But because I'm just thinking now, that because DNA sequencing is something that you do not do blood test thing. Yeah. It is something that you do not do. But..."
+  },
+  {
+    "id": "turn-74",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "24:26",
+    "html": "No."
+  },
+  {
+    "id": "turn-75",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "24:26",
+    "html": "S-Drive is the one you do. <span class=\"asr-fix-pill\" title=\"Clarifying that Jelena performs the S-Drive wellness scan (not DNA or blood draws).\">✨ Fixed: \"S-Drive is the one you do.\" (note-taker: \"Stripe is the one you do.\")</span>"
+  },
+  {
+    "id": "turn-76",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "24:28",
+    "html": "Yes."
+  },
+  {
+    "id": "turn-77",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "24:28",
+    "html": "So I was just thinking that because we're comparing three different test systems, maybe the Description needs to be lifted up a bit just for comparison's sake."
+  },
+  {
+    "id": "turn-78",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "24:37",
+    "html": "Okay."
+  },
+  {
+    "id": "turn-79",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "24:39",
+    "html": "Sake. But I will think about that."
+  },
+  {
+    "id": "turn-80",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "24:42",
+    "html": "All right... So what I'm trying to explain in here is that DNA is examining your past."
+  },
+  {
+    "id": "turn-81",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "24:52",
+    "html": "Yes."
+  },
+  {
+    "id": "turn-82",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "24:53",
+    "html": "Blood test is examining your present state, and epigenetics is examining your present, but is looking into the future because if you continue with the lifestyle and your stress levels, for example, which have the biggest impact right now, if you continue like that, the system shows you exactly what will happen. Because I have clients who say, \"Well, but I have no issues with this organ or with this area of my body.\" So the answer is yes, but if you continue with the lifestyle of so and so, with the diet, so and so, with a lot of sugar, alcohol, etc., and no movement, this is what will happen."
+  },
+  {
+    "id": "turn-83",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "25:47",
+    "html": "So I think you did explain it very well. So, the short version of this would be... DNA shows where you come from..."
+  },
+  {
+    "id": "turn-84",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "25:58",
+    "html": "Yeah..."
+  },
+  {
+    "id": "turn-85",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "25:58",
+    "html": "Blood testing shows where you are, and..."
+  },
+  {
+    "id": "turn-86",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "26:00",
+    "html": "Yes..."
+  },
+  {
+    "id": "turn-87",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "26:00",
+    "html": "S drive testing is where you're going."
+  },
+  {
+    "id": "turn-88",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "26:03",
+    "html": "Exactly. Yeah."
+  },
+  {
+    "id": "turn-89",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "26:04",
+    "html": "Yeah, I think you explained..."
+  },
+  {
+    "id": "turn-90",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "26:06",
+    "html": "Good. I like it. Yes. So please repeat DNA."
+  },
+  {
+    "id": "turn-91",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "26:12",
+    "html": "DNA sequencing tells us where you've come from. Blood testing tells us where you are right now. An S drive wellness testing report tells us where you're going."
+  },
+  {
+    "id": "turn-92",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "26:41",
+    "html": "Are you right? Yup. Okay, and then I'd like to touch on the beyond Darwin because that's very related to the presentation. So our genes... Just to relate to biotechnology and S drive... So there is a doctor who is my... How to say? Well, I like his studies, and he was the <span class=\"vocab-mark\" data-vkey=\"precursor\" onclick=\"inspectVocab('precursor')\">precursor</span> of epigenetics. So 40 years ago, he first published a paper, and he said, \"We are no longer our genes.\" So we can... With our consciousness, with our lifestyle, diet... Influence our gene expression, not the genes themselves. <span class=\"asr-fix-pill\" title=\"Explaining epigenetics accurately: lifestyle regulates gene expression without altering inherited DNA.\">✨ Fixed: \"Influence our gene expression, not the genes themselves.\" (note-taker: \"Manipulate our gene expression, not gene excel.\")</span> So after it took him 40 years to be able to finally overcome the gap of him being not on the level with Darwin because this is what he said. He had to go through terrible sickness, which was lung cancer. But having that experience in his life, he tested his own thesis and came up with a book. Finally, he published a book because he couldn't speak due to his sickness. So he finally published a book. He says, \"No, this is what happens. You are no longer your genes. You have full control over your health.\" Therefore, this is another proof that in prevention, we can, being early enough in prevention, we can influence even advanced health challenges."
+  },
+  {
+    "id": "turn-93",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "29:13",
+    "html": "Yeah, I see what you're saying. So..."
+  },
+  {
+    "id": "turn-94",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "29:16",
+    "html": "I don't want to say that I am there to cure cancer, but I want to say that prevention..."
+  },
+  {
+    "id": "turn-95",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "29:22",
+    "html": "I think..."
+  },
+  {
+    "id": "turn-96",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "29:22",
+    "html": "Really matters."
+  },
+  {
+    "id": "turn-97",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "29:23",
+    "html": "No. And you worded it amazingly just then, I think. And I think you were spot on that, like you say, it's about being early, being..."
+  },
+  {
+    "id": "turn-98",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "29:34",
+    "html": "Yes..."
+  },
+  {
+    "id": "turn-99",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "29:35",
+    "html": "<span class=\"vocab-mark\" data-vkey=\"preemptive\" onclick=\"inspectVocab('preemptive')\">Preemptive</span> care. Because you're right. This test, like we said before, lets us know where you're going. It lets us know the... It gives you early warning. Right. This is..."
+  },
+  {
+    "id": "turn-100",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "29:57",
+    "html": "It gives you early warning. So, and I have to tell you, it really works. The scanner, it's whatever if... It's possible. Well, the medical institutions use that spa use that. Somebody has to be, of course, a certified therapist. If there is an opportunity I can introduce somebody to because I know the area country manager. You can just purchase this device just like that on the market. So it's all through specific people. It's not a device you can purchase on the marketplace. So, anyway, the method personnel roadmap. I would like to explain that how the method has been created. So since we have our self-awareness and digital concierge questionnaire. So the method takes the questionnaire results as a <span class=\"vocab-mark\" data-vkey=\"baseline\" onclick=\"inspectVocab('baseline')\">baseline</span> wellness and combines them with results of epigenetic testing, and then it integrates and produces the personal roadmap, which helps the client to continue with the wellness beyond the path."
+  },
+  {
+    "id": "turn-101",
+    "chapterId": "chap-4",
+    "chapterTitle": "Chapter IV • Slide 11 Personal Roadmap & Five-Star Anticipation (31:30)",
+    "speaker": "Louie",
+    "time": "31:51",
+    "html": "Okay, let me take a slide and you need a copy, and I'll see if I can make that up. Okay, I do have the code for that now, thanks. Okay, thank you very much. What do you think about this slide? I love the color, the color coordinated, you've color coordinated it so it looks..."
+  },
+  {
+    "id": "turn-102",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "32:46",
+    "html": "Yes."
+  },
+  {
+    "id": "turn-103",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "32:46",
+    "html": "More separate."
+  },
+  {
+    "id": "turn-104",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "32:46",
+    "html": "Okay, page 11, yes. Page 11..."
+  },
+  {
+    "id": "turn-105",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "32:49",
+    "html": "Yes, sorry."
+  },
+  {
+    "id": "turn-106",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "32:50",
+    "html": "Yes. So what is your question?"
+  },
+  {
+    "id": "turn-107",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "32:55",
+    "html": "What do you think about this page now, this roadmap? You've fragmented it, which is fantastic, right? You can see that. It has components of it's in a pyramid shape. Okay, I think this is great. Slight tweaks, I think..."
+  },
+  {
+    "id": "turn-108",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "33:25",
+    "html": "Tell me."
+  },
+  {
+    "id": "turn-109",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "33:25",
+    "html": "Very small. For example, because if you're going to have it in a pyramid shape, the text in the boxes, I think they should be in a pyramid shape. So center aligned. So at the moment, they're aligned to the left. It makes it look a little bit off. So just making them centered would, on all the boxes, make them look spatially neater. I think..."
+  },
+  {
+    "id": "turn-110",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "33:58",
+    "html": "Okay..."
+  },
+  {
+    "id": "turn-111",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "33:58",
+    "html": "Just these are just small, tiny things. I think that they would help to show the steps."
+  },
+  {
+    "id": "turn-112",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "34:05",
+    "html": "Yes..."
+  },
+  {
+    "id": "turn-113",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "34:06",
+    "html": "Yeah, because right now it is stepping. But we can, as a visual cue, just small things. We can make it..."
+  },
+  {
+    "id": "turn-114",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "34:13",
+    "html": "No..."
+  },
+  {
+    "id": "turn-115",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "34:14",
+    "html": "Seem more..."
+  },
+  {
+    "id": "turn-116",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "34:14",
+    "html": "Wonderful, thank you, I can see that now. Yeah..."
+  },
+  {
+    "id": "turn-117",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "34:16",
+    "html": "Yeah."
+  },
+  {
+    "id": "turn-118",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "34:18",
+    "html": "Yes to really create a pyramid, thank you very much. I. I will amend that gra here."
+  },
+  {
+    "id": "turn-119",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "34:30",
+    "html": "Very good. Very good."
+  },
+  {
+    "id": "turn-120",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "34:32",
+    "html": "Okay, so in here there will be added on page 11. They will be added to the front page of the discovery report which I have created by the method just to show them. So they are familiar with how it looks that it's all personalized. It's not a generic document. That's why the importance of the pyramid of the sequencing that it has to be aligned without a digital questionnaire. Epigenetic testing has very... Someone can ask me, \"Okay, Ylena, what's my general health?\" Yeah, I can have a look and give you a general idea in 15 minutes. But to go deeper and to make it <span class=\"vocab-mark\" data-vkey=\"bespoke\" onclick=\"inspectVocab('bespoke')\">bespoke</span>... As we said, these two components must work together. So then what the guest really takes home is the essence of the two brought together. So we look at personal interpretation, 90-day nutrient and food guide with personalized food that the client has to eat in order to balance the biomarkers, which have been highlighted in deficiencies. It will include a personalized optimal plate with proteins, fibers, and to power up the diet as well as longevity profile. At the end, they will receive personalized recommendations in a letter with the supplements. Perhaps as a part of this cover, I'm not including any optimization recommendations because that's in a more advanced package, it's more expensive because there is a lot more work. Therefore, this is what is included in this cover report page 12. I would like to present to you how, from a simple conversation with the client who arrives at the desk, to the desk at Le Legrand Bellevue Spa, where we mentioned... Did we mention that they are in full control? Ask, listen, and refer. No, we did."
+  },
+  {
+    "id": "turn-121",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "37:44",
+    "html": "Not yet. You do have it on the slide. You..."
+  },
+  {
+    "id": "turn-122",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "37:47",
+    "html": "Yes, I..."
+  },
+  {
+    "id": "turn-123",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "37:48",
+    "html": "A down..."
+  },
+  {
+    "id": "turn-124",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "37:48",
+    "html": "Can see it's late. Yeah, okay, I have to tweak a bit because that would be very well connected, so ask, listen, and refer would be before this, so ask, listen. Okay, page 16. That's where we have full control over the wellness concierge. Yeah, I think I missed the slide. Wellness concierge. This is where we have full control over the client experience. When they arrive at the Le Legrand, we have to focus fully on asking them questions. Without asking them questions, we wouldn't know what they would like or anticipate. Because this is in five star hotels, it's all about <span class=\"vocab-mark\" data-vkey=\"anticipation\" onclick=\"inspectVocab('anticipation')\">anticipation</span>. So we must read the. We must be able to use our instincts to read the. The to..."
+  },
+  {
+    "id": "turn-125",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "38:57",
+    "html": "To provide. To provide? We. Yeah, because we don't need our instincts to re read, but we need our instincts to provide. Yeah, our expertise..."
+  },
+  {
+    "id": "turn-126",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "39:14",
+    "html": "Good, yeah, I got stuck there. We need our instincts. Okay, I will work on this slide, wellness concierge to provide the service. So by asking the right questions, then we can verify and listen to the focus, and therefore we'll be able to easily refer to the method. Okay, I will work on this. Okay, it's a little bit messy."
+  },
+  {
+    "id": "turn-127",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "40:04",
+    "html": "But you got a good direction, though. You have very good... You're right, but you're doing well, though. It seems like... Yeah, you have control even though you have to work on it. You have good direction on it. So it's good."
+  },
+  {
+    "id": "turn-128",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "40:17",
+    "html": "Thank you very much. Yes..."
+  },
+  {
+    "id": "turn-129",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "40:18",
+    "html": "It's good."
+  },
+  {
+    "id": "turn-130",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "40:18",
+    "html": "I feel much better about this presentation today. Yes, feel much better. Okay, so I would like to go back, yes, you have a comment."
+  },
+  {
+    "id": "turn-131",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "40:29",
+    "html": "I would just say I love the pictures of yourself in here. I think..."
+  },
+  {
+    "id": "turn-132",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "40:34",
+    "html": "Thank you."
+  },
+  {
+    "id": "turn-133",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "40:35",
+    "html": "You need more, especially at the beginning."
+  },
+  {
+    "id": "turn-134",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "40:39",
+    "html": "Okay. Yeah, maybe I do a first slide with me, something I don't know yet, I will work on it. So from having control... From having... From being a personal wellness concierge at Le Grand, I would like to explain the client journey. So when you already referred to exploring the method, we will have available a brochure for the client or a tabletop which will be displayed close by with a QR code on it. It's a simple way. So the client has to just access and book. After they booked and paid, they will receive a calendar. Would they be able to choose the date and time of the appointment followed by the questionnaire, which will have to be mandatory filled in order to take the test because that's comes in the. In the package as well as they be able at the same time as a sequence, they'll be able to book directly. 60 minutes review so that they have a plan. They have a journey they start they starting a journey and they feel they're taken care of. And next one is okay now, but then okay, yeah, maybe a little bit tweaking. So now I would like to. After that you met me for past that. You have. You've got familiar with me for past 20 minutes. I would like to take a minute to introduce myself. And so my name is Ylena. I am and I am, an integrative nutrition health coach, a diploma, diplomed, graduated, diplom..."
+  },
+  {
+    "id": "turn-135",
+    "chapterId": "chap-5",
+    "chapterTitle": "Chapter V • Specialist Bio, Pharmacy Roots & Alpine Sledge Recovery (43:00)",
+    "speaker": "Louie",
+    "time": "43:29",
+    "html": "A graduate. Graduate?"
+  },
+  {
+    "id": "turn-136",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "43:31",
+    "html": "Graduate. How otherwise? Because I feel like a student graduate. How deep is it? Diploma-qualified now, is it?"
+  },
+  {
+    "id": "turn-137",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "43:41",
+    "html": "Well, it depends how, you can say, w what level do you want to say that you are, for example..."
+  },
+  {
+    "id": "turn-138",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "43:55",
+    "html": "Well, I did my bachelor's in business, so this is a little bit higher now because I did my TSES in a year and a half of this and then an additional license, so I think it's a little bit higher than student."
+  },
+  {
+    "id": "turn-139",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "44:10",
+    "html": "It depends if you want to say where you came from. So... But if you want to say that you... Your sector, your discipline, your..."
+  },
+  {
+    "id": "turn-140",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "44:22",
+    "html": "Not another word. Instead of a graduate, how do I say..."
+  },
+  {
+    "id": "turn-141",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "44:28",
+    "html": "But where do you want to say exactly you came from, a specific one, from university or from something else because we can use different ones."
+  },
+  {
+    "id": "turn-142",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "44:38",
+    "html": "Its integrity? It's an institute, it's an academy."
+  },
+  {
+    "id": "turn-143",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "44:45",
+    "html": "Okay, do you represent the academy?"
+  },
+  {
+    "id": "turn-144",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "44:49",
+    "html": "What do you mean?"
+  },
+  {
+    "id": "turn-145",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "44:50",
+    "html": "So the academy. Were you trained from it? Then do you represent it as well now? Or..."
+  },
+  {
+    "id": "turn-146",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "44:59",
+    "html": "Yeah, yes, I love it's absolutely amazing. It's, e it taught me that there is a way to access functionality medicine because this is not a medicine, it's a yes, it's a functional medicine. So we're looking. It taught me a fantastic way to approach our health that not everything is a cause and effect. No, everything is a cause and effect. So we need to go to the root of a disease in order to really heal it. Not only cure the because western medicine. Sorry, I'm I am trying to put my thoughts together. So..."
+  },
+  {
+    "id": "turn-147",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "45:55",
+    "html": "Sorry."
+  },
+  {
+    "id": "turn-148",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "45:55",
+    "html": "Western medicine is curing the effect only, and the functional medicine is going to the causes to the roots. Yeah."
+  },
+  {
+    "id": "turn-149",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "46:09",
+    "html": "So if you want to say that you're from this discipline, you can say so. So you want to veer away from the labelization of a student, then the next step up is like a <span class=\"vocab-mark\" data-vkey=\"specialist\" onclick=\"inspectVocab('specialist')\">specialist</span>."
+  },
+  {
+    "id": "turn-150",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "46:26",
+    "html": "<span class=\"vocab-mark\" data-vkey=\"specialist\" onclick=\"inspectVocab('specialist')\">Specialist</span> is good. Yeah."
+  },
+  {
+    "id": "turn-151",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "46:27",
+    "html": "Yeah."
+  },
+  {
+    "id": "turn-152",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "46:28",
+    "html": "Sounds better because..."
+  },
+  {
+    "id": "turn-153",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "46:28",
+    "html": "Yeah."
+  },
+  {
+    "id": "turn-154",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "46:29",
+    "html": "Yes, it sounds better. Okay, especially so..."
+  },
+  {
+    "id": "turn-155",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "46:34",
+    "html": "I'm a <span class=\"vocab-mark\" data-vkey=\"specialist\" onclick=\"inspectVocab('specialist')\">specialist</span> from..."
+  },
+  {
+    "id": "turn-156",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "46:37",
+    "html": "Yeah, I'm a <span class=\"vocab-mark\" data-vkey=\"specialist\" onclick=\"inspectVocab('specialist')\">specialist</span> from integrative. Okay, yes, I see you. Okay, specialists from... Okay, as so, yes, okay. So my name is Ylena, I am a specialist from the Integrative Nutrition Health Coaching Academy in New York, and the licensed bioresonance practitioner from Switzerland. Actually, I did my license in Switzerland."
+  },
+  {
+    "id": "turn-157",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "47:06",
+    "html": "It sounds fantastic. It sounds..."
+  },
+  {
+    "id": "turn-158",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "47:08",
+    "html": "Thank you..."
+  },
+  {
+    "id": "turn-159",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "47:08",
+    "html": "Great."
+  },
+  {
+    "id": "turn-160",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "47:08",
+    "html": "Very much. Yes, sounds good now. Yes, it sounds professional. I love it."
+  },
+  {
+    "id": "turn-161",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "47:13",
+    "html": "I'm sorry about interrupting earlier. I just wanted to clarify because then I could add the right word. Sorry about that."
+  },
+  {
+    "id": "turn-162",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "47:20",
+    "html": "No very good you do that I agree it's good I appreciate that. So wellness integration so what? I do well based on my own health experience because me being in wellness in industry and as a interest and Hopi it's for over ten years. My family is backgr. My family background is medical. Medical background? How to say this?"
+  },
+  {
+    "id": "turn-163",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "48:00",
+    "html": "Well, first of all, I would reverse the order of your words, so you would start with \"for over ten years.\""
+  },
+  {
+    "id": "turn-164",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "48:09",
+    "html": "Yes, for over ten years."
+  },
+  {
+    "id": "turn-165",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "48:13",
+    "html": "Then I have been... Then you insert what you want to say. Do you want to say that you come from a family? I come from a background of medical professionals."
+  },
+  {
+    "id": "turn-166",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "48:31",
+    "html": "Yes, I come from a family of medical professionals. So my mother, my grandmother, my aunts, are all pharmacists. Pharmacists and medical professionals, so... But my intention seeing how much medicine we had at home always... It was an insane amount. We had a room that I could open a pharmacy. We had a room designated for only medicine."
+  },
+  {
+    "id": "turn-167",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "49:30",
+    "html": "For medicine."
+  },
+  {
+    "id": "turn-168",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "49:31",
+    "html": "So I could. Okay, I won't tell this to people, but it's so interesting that I could take a ladder. I had to take a ladder and to. We had so many shelves. It was so high ceiling so. And I hated it because deep inside, from early age of five, I had, a weight issues. So I didn't eat much anyway. I don't know, maybe psychological. So I was fed with all these fats like fish fat and my God, I hate it. So from early age, I wanted to be different. I wanted to find an answer in a natural approach. That's why ten years back I started with yoga and meditation, which helped me a lot. Eight years ago I went to Costa Rica for our retreat and I met fantastic people, among them integrative nutrition health coaches, who inspired me to take this particular course. Not until three years ago I began studies because it was quite pricey. So I had to prepare. So the essence of what I want to say is that I applied my own method on myself. Due to a huge, life-threatening accident in Swiss Alps on a sledge at high speed, I had a frontal collision with a massive tree. So I didn't make a turn and I went off-piste <span class=\"asr-fix-pill\" title=\"Standard ski/Alpine term 'off-piste' (outside the marked trail).\">✨ Fixed: \"I went off-piste\" (note-taker: \"I went off piece\")</span>. So anyway, it cost me two years of recovery and ten operations to date. So I had my face fully broken, my arm, so everything was plated with metals."
+  },
+  {
+    "id": "turn-169",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "51:58",
+    "html": "Never ever be..."
+  },
+  {
+    "id": "turn-170",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "51:58",
+    "html": "Yeah..."
+  },
+  {
+    "id": "turn-171",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "51:58",
+    "html": "Able to tell at all that. Yeah."
+  },
+  {
+    "id": "turn-172",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "52:00",
+    "html": "Thank you very much, yes, but it's absolutely true. I'm very lucky to be in Switzerland with this Swiss precision and doctors and care. So what I'm trying to say is that... Okay, I will make it more concise for next time because now I'm trying to talk to you so you understand the background. What I'm trying to say is that when I started my studies, it was interrupted by this accident. But I was so <span class=\"vocab-mark\" data-vkey=\"persistent\" onclick=\"inspectVocab('persistent')\">persistent</span> and determined to finish them that during my recovery I had my arm completely disabled. My eye, one of my eyes was closed, so I could not really function properly, but I was sitting and I was studying because I really wanted. I don't know, it was my motivation. It was a driver towards getting well. I don't know. What time is it? Okay. So I applied, and this experience really helped me to apply the method and bring it to life so that I can really help people now and be able to look at how they really feel and then apply technology to really personalize and make the service <span class=\"vocab-mark\" data-vkey=\"bespoke\" onclick=\"inspectVocab('bespoke')\">bespoke</span>."
+  },
+  {
+    "id": "turn-173",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "53:46",
+    "html": "So I just have some... Unfortunately, I do have a class starting in a few minutes, but I have to give you some..."
+  },
+  {
+    "id": "turn-174",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "53:52",
+    "html": "Yes, of course."
+  },
+  {
+    "id": "turn-175",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "53:52",
+    "html": "Feedback. I have. I have to give you some feedback. First of all, that's great that you're talking about your history, and just it's a very good opportunity to ground yourself with them. You know, I loved your <span class=\"vocab-mark\" data-vkey=\"origin\" onclick=\"inspectVocab('origin')\">origin</span> story. So, for example, that you grew up in a family of pharmacists, have you got a picture of you with in a pharmac, an old pharmacist's setting? And..."
+  },
+  {
+    "id": "turn-176",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "54:21",
+    "html": "I think... No, I can ask my mother. But yes, I can ask my mom."
+  },
+  {
+    "id": "turn-177",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "54:25",
+    "html": "That would be a great picture if that does exist, but plus, it'll be a great way to connect with the star as well. Earlier on, it's better in the presentation. So they warm to you quicker. They warm..."
+  },
+  {
+    "id": "turn-178",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "54:41",
+    "html": "Okay."
+  },
+  {
+    "id": "turn-179",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "54:41",
+    "html": "To you quicker, and it'd be lovely. I think it'll be a very good winner to see something like that, some kind of... Your origins. We all have an <span class=\"vocab-mark\" data-vkey=\"origin\" onclick=\"inspectVocab('origin')\">origin</span>, and it's always nice to share it, especially when it's something quite like that."
+  },
+  {
+    "id": "turn-180",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "54:55",
+    "html": "So do you think that I move this slide, meet me earlier?"
+  },
+  {
+    "id": "turn-181",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "55:02",
+    "html": "Yes. And I'm I've while we've been doing the I've been playing around, let me show you. I haven't put it into the pyramid format yet, but let me show you. I don't know where it is. So I've just been playing around. I don't know... I'm trying to show how it all combines together in format and is not correct, but I'm just trying to show how things come together more. I don't know if you can see that. I'm not saying it would be like that, but maybe something to show the three parts are coming together."
+  },
+  {
+    "id": "turn-182",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "56:02",
+    "html": "Okay..."
+  },
+  {
+    "id": "turn-183",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "56:03",
+    "html": "Maybe, but I don't know, I'll have..."
+  },
+  {
+    "id": "turn-184",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "56:04",
+    "html": "Could you send me this somehow?"
+  },
+  {
+    "id": "turn-185",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "56:08",
+    "html": "Yes, that's no problem. So I can put it into your notes. So if these notes take this element the three dot JS HTML, the method personal roadmap, and upload it into GitHub at the end of the lesson, please, so the notes will do automatically now."
+  },
+  {
+    "id": "turn-186",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "56:24",
+    "html": "Perfect..."
+  },
+  {
+    "id": "turn-187",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "56:25",
+    "html": "Okay..."
+  },
+  {
+    "id": "turn-188",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "56:25",
+    "html": "Thank you so much."
+  },
+  {
+    "id": "turn-189",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "56:26",
+    "html": "No problem. Okay, very good."
+  },
+  {
+    "id": "turn-190",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "56:28",
+    "html": "Good, yes..."
+  },
+  {
+    "id": "turn-191",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "56:28",
+    "html": "I have to go straight into the next lesson. But then at... I think in two hours time I will be free again and I will start thinking and I'll go over the notes myself and I'm going to go have a coffee and go over everything because..."
+  },
+  {
+    "id": "turn-192",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "56:45",
+    "html": "Okay..."
+  },
+  {
+    "id": "turn-193",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "56:45",
+    "html": "Unfortunately I can't sit..."
+  },
+  {
+    "id": "turn-194",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "56:48",
+    "html": "No, of course..."
+  },
+  {
+    "id": "turn-195",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "56:48",
+    "html": "Now on the pin."
+  },
+  {
+    "id": "turn-196",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "56:50",
+    "html": "That's absolutely fine. I will book a next session somehow in a couple of days so I have time to pre to re tweak, so okay..."
+  },
+  {
+    "id": "turn-197",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "56:58",
+    "html": "No problem, I'll get back to you..."
+  },
+  {
+    "id": "turn-198",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "56:59",
+    "html": "Thank you so much."
+  },
+  {
+    "id": "turn-199",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "57:01",
+    "html": "Later on today. I'll get back to you..."
+  },
+  {
+    "id": "turn-200",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "57:02",
+    "html": "Okay..."
+  },
+  {
+    "id": "turn-201",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "57:03",
+    "html": "Later on today..."
+  },
+  {
+    "id": "turn-202",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "57:03",
+    "html": "Great. Thanks a lot."
+  },
+  {
+    "id": "turn-203",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "57:04",
+    "html": "Thank you. Good work..."
+  },
+  {
+    "id": "turn-204",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "57:06",
+    "html": "Thank you."
+  },
+  {
+    "id": "turn-205",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "57:06",
+    "html": "Very nice. Okay..."
+  },
+  {
+    "id": "turn-206",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "57:10",
+    "html": "I appreciate that. Thank you, Louise."
+  },
+  {
+    "id": "turn-207",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Louie",
+    "time": "57:11",
+    "html": "Goodbye, thank you, bye..."
+  },
+  {
+    "id": "turn-208",
+    "chapterId": "",
+    "chapterTitle": "",
+    "speaker": "Jelena",
+    "time": "57:12",
+    "html": "Bye."
+  }
+];
+    const STUDENT_STRENGTHS = [
+  {
+    "time": "🕒 01:55",
+    "phrase": "\"A middle ground between a spa and a medical practice\"",
+    "note": "Nuanced C1 positioning that explains why the Digital Concierge asks clear wellness baseline questions without feeling clinical."
+  },
+  {
+    "time": "🕒 07:12",
+    "phrase": "Gstaad Local Hook: \"Come up — slow down... Then Monday arrives\"",
+    "note": "Wove Gstaad's real 1,100m village motto directly into your Slide 2 emotional hook."
+  },
+  {
+    "time": "🕒 16:46",
+    "phrase": "\"Nourish from the inside so results are better from the outside\"",
+    "note": "Effortless commercial bridge showing Bellevue therapists how THE METHOD amplifies their own facials and body treatments."
+  },
+  {
+    "time": "🕒 24:53",
+    "phrase": "Past (DNA) · Present (Blood) · Future Direction (S-Drive)",
+    "note": "Explained the three testing modalities with crystal clarity — zero defensiveness, 100% guest-friendly."
+  },
+  {
+    "time": "🕒 37:48",
+    "phrase": "\"In five-star hotels, it's all about anticipation\"",
+    "note": "Spoke the exact leadership language of luxury Swiss hospitality managers."
+  },
+  {
+    "time": "🕒 48:31",
+    "phrase": "Unforgettable Origin Story (Pharmacy Room → Alpine Recovery)",
+    "note": "Applying your own method through 10 surgeries after a high-speed Alpine sledge collision gives you unmatched authenticity."
+  }
+];
+    const GENTLE_POLISHES = [
+  {
+    "topic": "Uncountable Noun: 'Advice'",
+    "time": "07:12",
+    "said": "So I have used many advices from our last presentation.",
+    "natural": "I've used several pieces of advice (or suggestions) from our last session.",
+    "why": "'Advice' is uncountable in English — never 'advices'. Use 'pieces of advice', 'suggestions', or 'tips'."
+  },
+  {
+    "topic": "Executive Relative Clause: 'The results of which...'",
+    "time": "12:03",
+    "said": "which data will be formed, which results of data will be formed into a particular path.",
+    "natural": "We use two reports, the results of which determine which Le Grand Spa treatments I target.",
+    "why": "'The results of which determine...' links the assessment data to your treatment recommendations in one sleek C2 clause."
+  },
+  {
+    "topic": "Collocation With 'Instincts' & 'Anticipate'",
+    "time": "38:57",
+    "said": "We must be able to use our instincts to read the... to...",
+    "natural": "We rely on our instincts and expertise to anticipate what the guest needs.",
+    "why": "Pairing 'rely on our instincts' with 'provide/anticipate' avoids getting stuck on 'read the...'."
+  },
+  {
+    "topic": "Executive Credentials ('Specialist', Not 'Graduate')",
+    "time": "43:29",
+    "said": "I am an integrative nutrition health coach, a diploma, diplomed, graduated...",
+    "natural": "I'm a specialist from the Integrative Nutrition Academy in New York and a licensed bioresonance practitioner in Switzerland.",
+    "why": "'Specialist' and 'licensed practitioner' signal authority, whereas 'graduate' sounds like a recent student."
+  },
+  {
+    "topic": "Fronting Duration + Family Background",
+    "time": "48:00",
+    "said": "me being in wellness in industry... it's for over ten years. My family background is medical.",
+    "natural": "For over ten years, I've worked in wellness—and I actually come from a family of pharmacists and medical professionals.",
+    "why": "Starting with 'For over ten years, I've...' establishes authority immediately before introducing your family roots."
+  },
+  {
+    "topic": "Alpine Idiom: 'Missed a turn and went off-piste'",
+    "time": "51:35",
+    "said": "I didn't make a turn and I went off piece. So anyway, it cost me two years of recovery.",
+    "natural": "I missed a turn at high speed, went off-piste, and spent two years recovering across ten surgeries.",
+    "why": "'Missed a turn' and 'went off-piste' (/ˌɒfˈpiːst/) sound natural, vivid, and concise when telling your Alpine story."
+  }
+];
+    const ASR_FIXES = [
+  {
+    "speaker": "Jelena",
+    "time": "00:40",
+    "wrong": "I do real estate in Inksad, part-time",
+    "right": "I do real estate in Gstaad part-time",
+    "note": "The automated note-taker misheard the Swiss Alpine resort village Gstaad as 'Inksad'."
+  },
+  {
+    "speaker": "Jelena",
+    "time": "07:25",
+    "wrong": "That's the slogan for stat. Come up, slow down.",
+    "right": "That's the slogan for Gstaad: 'Come up — slow down.'",
+    "note": "Gstaad's famous official destination motto at 1,100 metres."
+  },
+  {
+    "speaker": "Jelena",
+    "time": "07:45",
+    "wrong": "finally as a spine and skin breaking stat",
+    "right": "finally on a spa and ski break in Gstaad",
+    "note": "Speech-to-text blended 'spa and ski break in Gstaad' into 'spine and skin breaking stat'."
+  },
+  {
+    "speaker": "Jelena",
+    "time": "10:15",
+    "wrong": "Legrand PAC / Le Legrand Pa / SPAR treatments",
+    "right": "Le Grand Spa / Le Grand Bellevue spa treatments",
+    "note": "Referring to Le Grand Spa at Le Grand Bellevue Gstaad."
+  },
+  {
+    "speaker": "Jelena",
+    "time": "10:35",
+    "wrong": "collect a hair strength... frequency of her follicle",
+    "right": "collect hair strands... frequency of the hair follicle",
+    "note": "Collecting 4 hair strands with bulbs for the S-Drive coil scanner."
+  },
+  {
+    "speaker": "Louie",
+    "time": "24:26",
+    "wrong": "Stripe is the one you do.",
+    "right": "S-Drive is the one you do.",
+    "note": "Clarifying that Jelena performs the S-Drive wellness scan (not DNA or blood draws)."
+  },
+  {
+    "speaker": "Jelena",
+    "time": "27:10",
+    "wrong": "Manipulate our gene expression, not gene excel.",
+    "right": "Influence our gene expression, not the genes themselves.",
+    "note": "Explaining epigenetics accurately: lifestyle regulates gene expression without altering inherited DNA."
+  },
+  {
+    "speaker": "Jelena",
+    "time": "31:15",
+    "wrong": "the method personnel roadmap... beyond the path",
+    "right": "THE METHOD Personal Roadmap... beyond the spa",
+    "note": "Walking through Slide 11 ('THE METHOD Personal Roadmap')."
+  },
+  {
+    "speaker": "Jelena",
+    "time": "51:35",
+    "wrong": "I went off piece",
+    "right": "I went off-piste",
+    "note": "Standard ski/Alpine term 'off-piste' (outside the marked trail)."
+  }
+];
+    const CULTURAL_PLACES = [
+  {
+    "meta": "Slide 09 • 25:47",
+    "badge": "3-Sentence Power Contrast",
+    "title": "DNA vs. Blood vs. S-Drive (Past · Present · Future)",
+    "desc": "Whenever a Bellevue receptionist or guest asks 'Why wouldn't I just do a blood test with my doctor?', this three-part rhythm answers with effortless clarity and zero medical overclaiming.",
+    "quote": "\"DNA sequencing tells us where you've come from. Blood testing tells us where you are right now. And an S-Drive wellness report tells us where you're going — giving you early warning for the next 90 days.\"",
+    "tags": [
+      "ObjectionHandling",
+      "PreemptiveCare",
+      "Clarity"
+    ]
+  },
+  {
+    "meta": "Slide 03/04 • 53:52",
+    "badge": "Storytelling Placement",
+    "title": "Move 'Meet Jelena' Earlier So Staff Warm to You Quicker",
+    "desc": "Instead of waiting 20 minutes until the end to introduce yourself, place a concise 35-second origin snapshot right after the opening hook — contrasting the ceiling-high medicine room of your pharmacist family with your personal recovery after your Alpine sledge accident.",
+    "quote": "\"For over ten years I've worked in wellness. I grew up in a family of pharmacists, yet after a serious Alpine sledge accident and ten surgeries, I used integrative nutrition and THE METHOD on myself to rebuild from the inside out.\"",
+    "tags": [
+      "OriginStory",
+      "TrustBuilder",
+      "Dec10Workshop"
+    ]
+  },
+  {
+    "meta": "Slide 11 • 31:51 & 55:02",
+    "badge": "3D Spatial Visual",
+    "title": "THE METHOD Personal Roadmap (Converging Flow)",
+    "desc": "Two distinct sources of insight — 01 Self-Awareness (12-min Digital Concierge QR) and 02 Personalised Assessment (needle-free S-Drive hair scan) — are synthesized by Jelena in a 60-minute consultation into One 90-Day Personal Roadmap.",
+    "quote": "\"To go deeper and make it truly bespoke, these two components must work together — so what the guest takes home is the essence of both brought into one 90-day plan.\"",
+    "tags": [
+      "Slide11",
+      "ThreeJS",
+      "PersonalRoadmap"
+    ]
+  },
+  {
+    "meta": "Slide 16 • 38:57 & 46:26",
+    "badge": "Executive Presence",
+    "title": "Five-Star Anticipation & Specialist Positioning",
+    "desc": "Frame the reception team as intuitive five-star hosts ('relying on our instincts to anticipate guest needs') and introduce yourself with senior authority ('Specialist & licensed bioresonance practitioner' rather than 'graduate').",
+    "quote": "\"My name is Jelena. I'm a specialist trained at the Integrative Nutrition Academy in New York and a licensed bioresonance practitioner here in Switzerland.\"",
+    "tags": [
+      "SpecialistBio",
+      "FiveStarHospitality",
+      "Gstaad"
+    ]
+  }
+];
+    const QUIZ_QUESTIONS = [
+  {
+    "q": "Which sentence uses the noun 'advice' naturally in professional English?",
+    "options": [
+      "I've incorporated several pieces of advice from our last session.",
+      "I have used many advices from our last presentation.",
+      "She gave me three great advices for the brochure.",
+      "Thank you for an advice about the pyramid."
+    ],
+    "correct": 0,
+    "explain": "'Advice' is uncountable in English — use 'several pieces of advice', 'some advice', or 'several suggestions'."
+  },
+  {
+    "q": "Complete the executive connector from Slide 07: 'We use two wellness reports, ___ determine which Le Grand Spa treatments we target.'",
+    "options": [
+      "the results of which",
+      "which results of data",
+      "that results of them",
+      "whose the data"
+    ],
+    "correct": 0,
+    "explain": "'The results of which determine...' is a crisp, high-level C2 relative clause linking reports to outcomes."
+  },
+  {
+    "q": "In our 3-way testing contrast, how do we summarize DNA sequencing, blood tests, and the S-Drive wellness scan?",
+    "options": [
+      "DNA = where you've come from • Blood = where you are now • S-Drive = where you're going",
+      "DNA = today's snapshot • Blood = inherited past • S-Drive = medical diagnosis",
+      "All three measure identical blood vitamin scales from 1 to 10",
+      "S-Drive replaces doctors and cures chronic disease"
+    ],
+    "correct": 0,
+    "explain": "Past (DNA), Present (Blood), and Future 90-day trajectory / preemptive care (S-Drive) makes the distinction instant."
+  },
+  {
+    "q": "Which self-introduction carries the strongest executive authority in front of Le Grand Bellevue's team?",
+    "options": [
+      "I'm a specialist trained at the Integrative Nutrition Academy in New York and a licensed bioresonance practitioner in Switzerland.",
+      "I am a diplomed student graduate from an integrative coaching school.",
+      "I studied for one and a half years so I am higher than a student.",
+      "I am the one who is taking the hair follicle test."
+    ],
+    "correct": 0,
+    "explain": "'Specialist' + 'licensed practitioner in Switzerland' projects calm, senior authority without sounding academic or junior."
+  },
+  {
+    "q": "What does 'preemptive care' (/priˈemp.tɪv/) mean when describing wellness prevention?",
+    "options": [
+      "Acting early based on warning signs before issues develop",
+      "Treating an emergency in a hospital after surgery",
+      "Repeating the same spa facial every weekend",
+      "Replacing nutrition with pharmaceutical shelves"
+    ],
+    "correct": 0,
+    "explain": "'Preemptive' means proactive — stepping in early with nutrition and lifestyle adjustments before problems escalate."
+  }
+];
+    const FLASHCARD_KEYS = Object.keys(VOCAB_DB).slice(0, 12);
+
+    // CORE APPLICATION ENGINE
+    let currentCardIndex = 0;
+    let isCardFlipped = false;
+    let quizAnswered = new Set();
+    let speechRate = 1.0;
+
+    function initHeaderAndHero() {
+      document.getElementById('page-title').textContent = `${LESSON_CONFIG.studentName}'s Peaceful English Sanctuary | ${LESSON_CONFIG.lessonNumber}`;
+      document.getElementById('brand-initial').textContent = LESSON_CONFIG.studentName.charAt(0).toUpperCase();
+      document.getElementById('brand-title').textContent = `${LESSON_CONFIG.studentName}'s Peaceful English Sanctuary`;
+      document.getElementById('brand-badge').textContent = `${LESSON_CONFIG.lessonNumber} • ${LESSON_CONFIG.lessonSubtitle}`;
+      document.getElementById('hero-meta-pill').textContent = `${LESSON_CONFIG.lessonDate} • ${LESSON_CONFIG.lessonSubtitle}`;
+      document.getElementById('hero-heading').innerHTML = LESSON_CONFIG.heroHeadingHtml;
+      document.getElementById('hero-intro').textContent = LESSON_CONFIG.heroIntroText;
+      document.getElementById('opt-student-speaker').value = LESSON_CONFIG.studentName;
+      document.getElementById('opt-student-speaker').textContent = `${LESSON_CONFIG.studentName}'s Turns Only`;
+      document.getElementById('stat-vocab-count').textContent = `${Object.keys(VOCAB_DB).length} Items`;
+      document.getElementById('stat-fixes-count').textContent = `${ASR_FIXES.length} Fixes`;
+
+      const chapters = TRANSCRIPT_TURNS.filter(t => t.chapterId && t.chapterTitle);
+      document.getElementById('chapter-pills-bar').innerHTML = chapters.map(c => `
+        <button onclick="scrollToChapter('${c.chapterId}')" class="px-2.5 py-1 rounded-lg bg-parchment-100 hover:bg-autumn-100 text-stone-700 text-xs font-medium transition border border-parchment-200">
+          ${c.time} • ${c.chapterTitle.split('•')[1] || c.chapterTitle}
+        </button>
+      `).join('');
+    }
+
+    function renderTranscript() {
+      const container = document.getElementById('transcript-stream-container');
+      const searchVal = (document.getElementById('transcript-search')?.value || '').toLowerCase().trim();
+      const speakerFilter = document.getElementById('speaker-filter')?.value || 'all';
+
+      let html = '';
+      TRANSCRIPT_TURNS.forEach(turn => {
+        if (turn.chapterTitle && speakerFilter === 'all' && !searchVal) {
+          html += `
+            <div id="${turn.chapterId}" class="pt-3 pb-1">
+              <div class="px-4 py-2.5 rounded-2xl bg-gradient-to-r from-sage-100/90 via-parchment-100 to-autumn-50 border border-sage-200 flex items-center gap-2 text-xs sm:text-sm font-serif font-bold text-sage-800 shadow-sm">
+                <span>${turn.chapterTitle}</span>
+              </div>
+            </div>
+          `;
+        }
+        if (speakerFilter !== 'all' && turn.speaker !== speakerFilter) return;
+        const plainText = turn.html.replace(/<[^>]+>/g, '').toLowerCase();
+        if (searchVal && !plainText.includes(searchVal) && !turn.time.includes(searchVal)) return;
+
+        const isStudent = turn.speaker !== 'Louie';
+        const cardStyle = isStudent
+          ? 'bg-[#fffdf9] border-l-4 border-l-autumn-500 border border-[#e6decb]'
+          : 'bg-[#f8faf8] border-l-4 border-l-sage-600 border border-[#d8e4dc]';
+        const badgeStyle = isStudent
+          ? 'bg-autumn-100 text-autumn-800 border-autumn-200'
+          : 'bg-sage-100 text-sage-800 border-sage-200';
+
+        html += `
+          <article id="${turn.id}" class="rounded-2xl p-4 sm:p-5 ${cardStyle} shadow-sm transition-all duration-300 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold border ${badgeStyle}">
+                  ${isStudent ? '🎙️ ' + turn.speaker : '🍂 Louie'}
+                </span>
+                <span class="font-mono text-xs text-stone-500">🕒 ${turn.time}</span>
+              </div>
+              <button onclick="speakPlainTurn('${turn.id}')" class="text-stone-400 hover:text-sage-700 transition p-1 rounded-lg">
+                <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+            <div class="text-sm sm:text-[15px] text-slatewarm-800 leading-relaxed">${turn.html}</div>
+          </article>
+        `;
+      });
+
+      container.innerHTML = html;
+      lucide.createIcons();
+      initVocabTooltips();
+    }
+
+    function initVocabTooltips() {
+      document.querySelectorAll('.vocab-mark').forEach(el => {
+        const key = el.getAttribute('data-vkey');
+        const item = VOCAB_DB[key];
+        if (!item) return;
+        if (el._tippy) el._tippy.destroy();
+        tippy(el, {
+          theme: 'autumn-sanctuary',
+          allowHTML: true,
+          interactive: true,
+          animation: 'shift-away',
+          maxWidth: 320,
+          content: `
+            <div class="p-2.5 space-y-2 text-left">
+              <div class="flex items-center justify-between gap-2 border-b border-parchment-200 pb-1.5">
+                <div>
+                  <span class="font-serif font-bold text-base text-slatewarm-900">${item.word}</span>
+                  <span class="block font-mono text-[10px] text-stone-500">${item.ipa} • ${item.pos}</span>
+                </div>
+                <div class="flex items-center gap-1">
+                  <span class="px-1.5 py-0.5 rounded bg-autumn-100 text-autumn-800 font-mono text-[10px] font-bold">${item.level}</span>
+                  <span class="px-1.5 py-0.5 rounded bg-sage-100 text-sage-800 font-mono text-[10px]">🕒 ${item.time}</span>
+                </div>
+              </div>
+              <p class="text-xs text-stone-700 leading-snug">${item.def}</p>
+              <div class="flex items-center justify-between pt-1 text-[11px] border-t border-parchment-200">
+                <span class="text-sage-800 font-semibold">${item.l1 || ''}</span>
+                <button onclick="speakWord('${item.word.replace(/'/g, "\\'")}')" class="px-2 py-0.5 rounded bg-sage-700 text-white text-[10px] font-semibold">🔊 Listen</button>
+              </div>
+            </div>
+          `
+        });
+      });
+    }
+
+    function inspectVocab(key) {
+      const item = VOCAB_DB[key];
+      if (!item) return;
+      document.getElementById('insp-time').textContent = `🕒 ${item.time}`;
+      document.getElementById('insp-word').textContent = item.word;
+      document.getElementById('insp-ipa').textContent = item.ipa;
+      document.getElementById('insp-pos').textContent = item.pos;
+      document.getElementById('insp-level').textContent = item.level;
+      document.getElementById('insp-def').textContent = item.def;
+      document.getElementById('insp-quote').textContent = item.quote;
+      document.getElementById('insp-l1-label').textContent = LESSON_CONFIG.l1FlagAndLabel;
+      document.getElementById('insp-l1').textContent = item.l1 || '';
+      document.getElementById('insp-audio-btn').setAttribute('onclick', `speakWord('${item.word.replace(/\s*\(.*?\)/g, '').replace(/'/g, "\\'")}')`);
+    }
+
+    function renderVocabGrid() {
+      const grid = document.getElementById('vocab-cards-grid');
+      const search = (document.getElementById('vocab-search')?.value || '').toLowerCase().trim();
+      const levelFilter = document.getElementById('vocab-level-filter')?.value || 'all';
+
+      const entries = Object.entries(VOCAB_DB).filter(([key, item]) => {
+        if (levelFilter !== 'all' && item.level !== levelFilter) return false;
+        if (search) {
+          const hay = `${item.word} ${item.def} ${item.l1 || ''} ${item.time}`.toLowerCase();
+          if (!hay.includes(search)) return false;
+        }
+        return true;
+      });
+
+      grid.innerHTML = entries.map(([key, item]) => `
+        <div class="sanctuary-subcard rounded-2xl p-5 flex flex-col justify-between space-y-3 hover:border-autumn-400">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-1.5">
+                <span class="px-2 py-0.5 rounded-md bg-autumn-100 text-autumn-800 font-mono text-[11px] font-bold">${item.level}</span>
+                <span class="px-2 py-0.5 rounded-md bg-parchment-100 text-stone-600 text-[11px]">${item.pos}</span>
+              </div>
+              <button onclick="jumpToTranscriptTurn('${item.turnId}', '${key}')" class="px-2.5 py-0.5 rounded-full bg-sage-100 hover:bg-sage-200 text-sage-800 font-mono text-[11px] font-semibold">
+                🕒 ${item.time} ↗
+              </button>
+            </div>
+            <div class="flex items-center justify-between gap-2 pt-1">
+              <div>
+                <h3 class="font-serif text-xl font-bold text-slatewarm-900">${item.word}</h3>
+                <span class="text-xs font-mono text-stone-500">${item.ipa}</span>
+              </div>
+              <button onclick="speakWord('${item.word.replace(/\s*\(.*?\)/g, '').replace(/'/g, "\\'")}')" class="p-2 rounded-xl bg-parchment-100 hover:bg-sage-100 text-sage-800">
+                <i data-lucide="volume-2" class="w-4 h-4"></i>
+              </button>
+            </div>
+            <p class="text-xs sm:text-sm text-stone-700 leading-relaxed">${item.def}</p>
+            <p class="text-xs italic text-stone-500 bg-parchment-50 p-2.5 rounded-xl border border-parchment-200">${item.quote}</p>
+          </div>
+          <div class="pt-2 border-t border-parchment-200 flex items-center justify-between text-xs">
+            <span class="text-sage-800 font-medium">${item.l1 || ''}</span>
+            <button onclick="jumpToTranscriptTurn('${item.turnId}', '${key}')" class="text-autumn-700 hover:underline font-semibold text-[11px]">See in Transcript →</button>
+          </div>
+        </div>
+      `).join('');
+      lucide.createIcons();
+    }
+
+    function jumpToTranscriptTurn(turnId, vocabKey) {
+      switchTab('transcript');
+      setTimeout(() => {
+        if (vocabKey) inspectVocab(vocabKey);
+        const el = document.getElementById(turnId);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          el.classList.remove('turn-highlight-flash');
+          void el.offsetWidth;
+          el.classList.add('turn-highlight-flash');
+        }
+      }, 100);
+    }
+
+    function renderFixesAndPlaces() {
+      // 1. Natural Strengths
+      const strengthsContainer = document.getElementById('student-strengths-grid');
+      if (strengthsContainer && Array.isArray(STUDENT_STRENGTHS)) {
+        strengthsContainer.innerHTML = STUDENT_STRENGTHS.map(s => {
+          const time = s.time || '⭐ Observed Today';
+          const phrase = s.phrase || s.title || '';
+          const note = s.note || s.desc || s.quote || '';
+          return `
+            <div class="p-4 rounded-2xl bg-white/95 border border-sage-200/90 shadow-sm space-y-1.5 transition hover:border-sage-400">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-[11px] text-sage-700 font-semibold">${time}</span>
+                <span class="text-[10px] px-2 py-0.5 rounded-full bg-sage-100 text-sage-800 font-medium">Natural Reflex</span>
+              </div>
+              <div class="font-bold text-slatewarm-900 text-sm leading-snug">${phrase}</div>
+              <p class="text-stone-600 text-xs leading-relaxed">${note}</p>
+            </div>
+          `;
+        }).join('');
+      }
+
+      // 2. Gentle Phrasing Polishes
+      const polishesContainer = document.getElementById('gentle-polishes-grid');
+      if (polishesContainer && Array.isArray(GENTLE_POLISHES)) {
+        polishesContainer.innerHTML = GENTLE_POLISHES.map(p => {
+          const topic = p.topic || 'Phrasing Polish';
+          const time = p.time || '';
+          const said = p.said || p.spoken || '';
+          const natural = p.natural || p.polished || '';
+          const why = p.why || p.note || '';
+          const safeAudio = (natural || '').replace(/'/g, "\\'");
+          return `
+            <div class="sanctuary-subcard rounded-2xl p-5 space-y-3 border-l-4 border-l-sage-500 shadow-sm">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-semibold text-sage-800 font-serif text-sm">${topic}</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-parchment-100 font-mono text-[11px] text-stone-600 border border-parchment-200">🕒 ${time}</span>
+              </div>
+              <div class="p-3 rounded-xl bg-autumn-50/70 border border-autumn-200/80 text-xs text-stone-600 space-y-1">
+                <div class="font-semibold text-autumn-800 uppercase text-[10px] tracking-wider">In the moment:</div>
+                <div class="italic text-stone-700 font-medium">"${said}"</div>
+              </div>
+              <div class="p-3 rounded-xl bg-sage-50 border border-sage-200 text-xs text-slatewarm-900 flex items-center justify-between gap-2">
+                <div>
+                  <div class="font-semibold text-sage-800 uppercase text-[10px] tracking-wider">Natural Polish:</div>
+                  <strong class="text-slatewarm-900 text-sm font-serif">"${natural}"</strong>
+                </div>
+                ${natural ? `<button onclick="speakWord('${safeAudio}')" class="p-2 rounded-xl bg-white text-sage-700 hover:bg-sage-100 border border-sage-200 transition shadow-xs" title="Listen">🔊</button>` : ''}
+              </div>
+              <p class="text-xs text-stone-600 leading-relaxed pt-0.5">${why}</p>
+            </div>
+          `;
+        }).join('');
+      }
+
+      // 3. ASR Speech-to-Text Corrections
+      const fixesContainer = document.getElementById('asr-fixes-grid');
+      if (fixesContainer && Array.isArray(ASR_FIXES)) {
+        fixesContainer.innerHTML = ASR_FIXES.map(f => `
+          <div class="sanctuary-subcard rounded-2xl p-4 sm:p-5 space-y-2.5 border-t-4 border-t-autumn-400 shadow-sm hover:border-autumn-500 transition">
+            <div class="flex items-center justify-between text-[11px] font-mono">
+              <span class="font-semibold text-autumn-700 px-2 py-0.5 rounded-md bg-autumn-50 border border-autumn-200">${f.speaker}</span>
+              <span class="text-stone-500">🕒 ${f.time}</span>
+            </div>
+            <div class="p-2 rounded-lg bg-parchment-50 border border-parchment-200 text-xs text-stone-500 line-through">
+              Note-taker wrote: "${f.wrong}"
+            </div>
+            <div class="text-sm font-serif font-bold text-sage-800 flex items-center gap-1.5">
+              <span>✨ Said: "${f.right}"</span>
+            </div>
+            <p class="text-xs text-stone-600 leading-relaxed">${f.note}</p>
+          </div>
+        `).join('');
+      }
+
+      // 4. Masterclass Topics & Strategy
+      const placesContainer = document.getElementById('cultural-places-grid');
+      if (placesContainer && Array.isArray(CULTURAL_PLACES)) {
+        placesContainer.innerHTML = CULTURAL_PLACES.map(c => `
+          <div class="sanctuary-subcard rounded-2xl p-6 sm:p-7 space-y-4 border-l-4 border-l-autumn-500 shadow-sm hover:border-autumn-600 transition">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="text-xs font-mono text-autumn-700 font-semibold px-2.5 py-0.5 rounded-full bg-autumn-50 border border-autumn-200">${c.meta}</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-autumn-100 text-autumn-800 text-[11px] font-medium border border-autumn-200">${c.badge}</span>
+            </div>
+            <h3 class="font-serif text-2xl sm:text-[1.65rem] font-bold text-slatewarm-900 leading-snug">${c.title}</h3>
+            <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">${c.desc}</p>
+            <div class="p-4 rounded-xl bg-parchment-50 border border-parchment-200 text-xs sm:text-sm italic text-stone-700 leading-relaxed border-l-2 border-l-autumn-400">
+              ${c.quote}
+            </div>
+            ${c.tags && c.tags.length ? `
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                ${c.tags.map(t => `<span class="px-2 py-0.5 rounded-md bg-sage-50 text-sage-700 text-[10px] font-mono border border-sage-200">#${t}</span>`).join('')}
+              </div>
+            ` : ''}
+          </div>
+        `).join('');
+      }
+    }
+
+    function renderFlashcard() {
+      const key = FLASHCARD_KEYS[currentCardIndex];
+      const item = VOCAB_DB[key];
+      if (!item) return;
+      document.getElementById('fc-counter').textContent = `Card ${currentCardIndex + 1} of ${FLASHCARD_KEYS.length}`;
+      document.getElementById('fc-badge').textContent = `${item.time} • ${item.pos} (${item.level})`;
+      document.getElementById('fc-front-title').textContent = item.word;
+      const subEl = document.getElementById('fc-sub');
+      const backEl = document.getElementById('fc-back-details');
+      if (!isCardFlipped) {
+        subEl.textContent = `${item.ipa} — Click card to reveal meaning & lesson context`;
+        backEl.classList.add('hidden');
+      } else {
+        subEl.textContent = item.def;
+        document.getElementById('fc-quote').textContent = item.quote;
+        document.getElementById('fc-l1').textContent = item.l1 || '';
+        backEl.classList.remove('hidden');
+      }
+    }
+    function flipFlashcard() { isCardFlipped = !isCardFlipped; renderFlashcard(); }
+    function nextFlashcard() { isCardFlipped = false; currentCardIndex = (currentCardIndex + 1) % FLASHCARD_KEYS.length; renderFlashcard(); }
+    function prevFlashcard() { isCardFlipped = false; currentCardIndex = (currentCardIndex - 1 + FLASHCARD_KEYS.length) % FLASHCARD_KEYS.length; renderFlashcard(); }
+    function speakCurrentFlashcard() { const item = VOCAB_DB[FLASHCARD_KEYS[currentCardIndex]]; if (item) speakWord(item.word); }
+
+    function renderQuiz() {
+      document.getElementById('quiz-container').innerHTML = QUIZ_QUESTIONS.map((q, qIdx) => `
+        <div class="sanctuary-subcard rounded-2xl p-4 space-y-2.5">
+          <p class="text-xs sm:text-sm font-medium text-slatewarm-900">${q.q}</p>
+          <div class="flex flex-wrap gap-2">
+            ${q.options.map((opt, oIdx) => `
+              <button id="qbtn-${qIdx}-${oIdx}" onclick="answerQuiz(${qIdx}, ${oIdx})" class="px-3 py-1.5 rounded-xl border border-[#dfd0b5] bg-parchment-50 hover:bg-autumn-100 text-xs font-medium text-stone-700 transition">${opt}</button>
+            `).join('')}
+          </div>
+          <p id="qexp-${qIdx}" class="hidden text-xs text-sage-800 bg-sage-50 p-2.5 rounded-xl border border-sage-200"></p>
+        </div>
+      `).join('');
+    }
+
+    function answerQuiz(qIdx, oIdx) {
+      const q = QUIZ_QUESTIONS[qIdx];
+      const expEl = document.getElementById(`qexp-${qIdx}`);
+      q.options.forEach((_, idx) => {
+        const btn = document.getElementById(`qbtn-${qIdx}-${idx}`);
+        if (idx === q.correct) btn.className = 'px-3 py-1.5 rounded-xl border border-sage-500 bg-sage-600 text-white text-xs font-semibold';
+        else if (idx === oIdx) btn.className = 'px-3 py-1.5 rounded-xl border border-autumn-300 bg-autumn-100 text-autumn-900 text-xs';
+      });
+      expEl.textContent = `✨ ${q.explain || q.exp || ''}`;
+      expEl.classList.remove('hidden');
+      if (oIdx === q.correct && !quizAnswered.has(qIdx)) {
+        quizAnswered.add(qIdx);
+        document.getElementById('quiz-score-badge').textContent = `${quizAnswered.size} / ${QUIZ_QUESTIONS.length} Completed`;
+        if (quizAnswered.size === QUIZ_QUESTIONS.length && typeof confetti === 'function') {
+          confetti({ particleCount: 55, spread: 60, origin: { y: 0.7 } });
+        }
+      }
+    }
+
+    function switchTab(tabName) {
+      ['transcript', 'vocab', 'fixes', 'places', 'practice'].forEach(t => {
+        const panel = document.getElementById(`tab-panel-${t}`);
+        const btn = document.getElementById(`tab-btn-${t}`);
+        if (t === tabName) {
+          panel.classList.remove('hidden');
+          btn.className = 'tab-btn flex-1 sm:flex-initial px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 bg-sage-700 text-white shadow-sm';
+        } else {
+          panel.classList.add('hidden');
+          btn.className = 'tab-btn flex-1 sm:flex-initial px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 text-stone-700 hover:bg-parchment-100';
+        }
+      });
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function filterTranscript() { renderTranscript(); }
+    function scrollToChapter(chapId) {
+      document.getElementById('speaker-filter').value = 'all';
+      document.getElementById('transcript-search').value = '';
+      renderTranscript();
+      const el = document.getElementById(chapId);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    let highlightsOn = true;
+    function toggleVocabHighlights() {
+      highlightsOn = !highlightsOn;
+      document.body.classList.toggle('hide-vocab-highlights', !highlightsOn);
+      document.getElementById('btn-toggle-highlights').querySelector('span').textContent = `Vocab Highlights: ${highlightsOn ? 'On' : 'Off'}`;
+    }
+
+    let asrBadgesOn = true;
+    function toggleAsrBadges() {
+      asrBadgesOn = !asrBadgesOn;
+      document.body.classList.toggle('hide-asr-fixes', !asrBadgesOn);
+      document.getElementById('btn-toggle-asr').querySelector('span').textContent = `Note-Taker Fixes: ${asrBadgesOn ? 'Visible' : 'Hidden'}`;
+    }
+
+    function setThemeMood(mood) { document.body.setAttribute('data-theme', mood); }
+    function setVoiceRate(rate) { speechRate = rate; }
+
+    function speakWord(text) {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'en-GB';
+      utter.rate = speechRate;
+      window.speechSynthesis.speak(utter);
+    }
+
+    function speakPlainTurn(turnId) {
+      const turn = TRANSCRIPT_TURNS.find(t => t.id === turnId);
+      if (!turn) return;
+      const temp = document.createElement('div');
+      temp.innerHTML = turn.html;
+      temp.querySelectorAll('.asr-fix-pill').forEach(el => el.remove());
+      speakWord(temp.textContent || '');
+    }
+
+    // Web Audio API Soundscape Engine
+    let audioCtx = null, soundscapePlaying = false, masterGain = null, lfoTimer = null, currentFilter = null;
+    function buildNoiseBuffer(ctx) {
+      const bufferSize = ctx.sampleRate * 4;
+      const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
+      const output = buffer.getChannelData(0);
+      let b0 = 0, b1 = 0, b2 = 0, b3 = 0, b4 = 0, b5 = 0, b6 = 0;
+      for (let i = 0; i < bufferSize; i++) {
+        const white = Math.random() * 2 - 1;
+        b0 = 0.99886 * b0 + white * 0.0555179;
+        b1 = 0.99332 * b1 + white * 0.0750759;
+        b2 = 0.96900 * b2 + white * 0.1538520;
+        b3 = 0.86650 * b3 + white * 0.3104856;
+        b4 = 0.55000 * b4 + white * 0.5329522;
+        b5 = -0.7616 * b5 - white * 0.0168980;
+        output[i] = (b0 + b1 + b2 + b3 + b4 + b5 + b6 + white * 0.5362) * 0.04;
+        b6 = white * 0.115926;
+      }
+      return buffer;
+    }
+
+    function toggleSoundscape() {
+      const label = document.getElementById('soundscape-label');
+      if (!soundscapePlaying) {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (!audioCtx) audioCtx = new AudioContext();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const noiseSource = audioCtx.createBufferSource();
+        noiseSource.buffer = buildNoiseBuffer(audioCtx);
+        noiseSource.loop = true;
+        currentFilter = audioCtx.createBiquadFilter();
+        masterGain = audioCtx.createGain();
+        masterGain.gain.value = parseFloat(document.getElementById('soundscape-volume').value || '0.22');
+        noiseSource.connect(currentFilter);
+        currentFilter.connect(masterGain);
+        masterGain.connect(audioCtx.destination);
+        noiseSource.start();
+        audioCtx._activeSource = noiseSource;
+        soundscapePlaying = true;
+        changeSoundscapePreset(document.getElementById('soundscape-preset').value);
+        label.textContent = 'London Breeze: Playing';
+      } else {
+        if (lfoTimer) clearInterval(lfoTimer);
+        if (audioCtx && audioCtx._activeSource) { try { audioCtx._activeSource.stop(); } catch (e) {} }
+        soundscapePlaying = false;
+        label.textContent = 'London Breeze Audio: Off';
+      }
+    }
+
+    function changeSoundscapePreset(preset) {
+      if (!currentFilter || !audioCtx) return;
+      if (lfoTimer) clearInterval(lfoTimer);
+      if (preset === 'breeze') {
+        currentFilter.type = 'bandpass';
+        currentFilter.frequency.value = 340;
+      } else if (preset === 'rain') {
+        currentFilter.type = 'lowpass';
+        currentFilter.frequency.value = 880;
+      } else {
+        currentFilter.type = 'lowpass';
+        currentFilter.frequency.value = 240;
+      }
+    }
+    function updateSoundscapeVolume(val) { if (masterGain && audioCtx) masterGain.gain.value = parseFloat(val); }
+
+    // Canvas Autumn Leaves Engine
+    const canvas = document.getElementById('autumn-breeze-canvas');
+    const ctx = canvas.getContext('2d');
+    let leaves = [], leafMode = 1, breezeTime = 0;
+    const LEAF_COLORS = ['rgba(190,111,56,0.42)', 'rgba(211,140,87,0.40)', 'rgba(165,191,177,0.42)', 'rgba(203,179,142,0.45)'];
+    function resizeCanvas() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+    function rebuildLeaves() {
+      const count = leafMode === 1 ? 15 : leafMode === 2 ? 30 : 0;
+      leaves = Array.from({ length: count }, () => ({
+        x: Math.random() * canvas.width, y: Math.random() * canvas.height,
+        size: 6 + Math.random() * 8, speedY: 0.35 + Math.random() * 0.55, speedX: 0.25 + Math.random() * 0.45,
+        angle: Math.random() * Math.PI * 2, spin: (Math.random() - 0.5) * 0.014, swayOffset: Math.random() * 100,
+        color: LEAF_COLORS[Math.floor(Math.random() * LEAF_COLORS.length)]
+      }));
+    }
+    function cycleLeafBreeze() {
+      leafMode = (leafMode + 1) % 3;
+      document.getElementById('leaves-label').textContent = leafMode === 1 ? 'Leaves: Gentle' : leafMode === 2 ? 'Leaves: Breeze' : 'Leaves: Still';
+      rebuildLeaves();
+    }
+    function animateLeaves() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      if (leafMode !== 0) {
+        breezeTime += 0.01;
+        leaves.forEach(l => {
+          l.y += l.speedY; l.x += l.speedX + Math.sin(breezeTime + l.swayOffset) * 0.45; l.angle += l.spin;
+          if (l.y > canvas.height + 20) { l.y = -20; l.x = Math.random() * canvas.width; }
+          if (l.x > canvas.width + 20) l.x = -20;
+          ctx.save(); ctx.translate(l.x, l.y); ctx.rotate(l.angle); ctx.fillStyle = l.color;
+          ctx.beginPath(); ctx.ellipse(0, 0, l.size, l.size * 0.52, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+        });
+      }
+      requestAnimationFrame(animateLeaves);
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      initHeaderAndHero();
+      renderTranscript();
+      renderVocabGrid();
+      renderFixesAndPlaces();
+      renderFlashcard();
+      renderQuiz();
+      if (LESSON_CONFIG.defaultSpotlightKey) inspectVocab(LESSON_CONFIG.defaultSpotlightKey);
+      rebuildLeaves();
+      animateLeaves();
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
