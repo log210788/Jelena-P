@@ -237,18 +237,39 @@
   <!-- CALMING AUTUMN BREEZE CANVAS OVERLAY -->
   <canvas id="autumn-breeze-canvas" class="fixed inset-0 pointer-events-none z-20 opacity-80"></canvas>
 
+  <!-- TOP MULTI-LESSON & 3D STUDIO BAR -->
+  <aside class="bg-[#f3ede1]/95 border-b border-[#dfd0b5] py-2 px-4 sm:px-6 lg:px-8 no-print relative z-50">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2 text-xs">
+      <div class="flex flex-wrap items-center gap-2">
+        <span class="font-mono uppercase tracking-wider text-stone-600 font-semibold">📚 Jelena's Archive:</span>
+        <a href="./index.html" class="px-3 py-1 rounded-full font-semibold transition bg-white hover:bg-autumn-50 text-slatewarm-900 border border-[#dfd0b5]">
+          ✨ Lesson 04 • Nov 28, 2026 (Latest)
+        </a>
+        <a href="./lesson-11-24.html" class="px-3 py-1 rounded-full font-semibold transition bg-sage-700 text-white shadow-sm">
+          📘 Lesson 03 • Nov 24, 2026
+        </a>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <a href="./Slide_11_Personal_Roadmap_Remake.html" target="_blank" rel="noopener" class="px-3.5 py-1 rounded-full bg-gradient-to-r from-[#475D70] to-[#344656] hover:brightness-110 text-[#F9F7F2] font-semibold shadow-sm transition inline-flex items-center gap-1.5 border border-[#C9A66B]/40">
+          <span>🧊 Open Full-Screen Three.js Slide 11 App</span>
+          <span>↗</span>
+        </a>
+      </div>
+    </div>
+  </aside>
+
   <!-- STICKY PEACEFUL NAVIGATION & ATMOSPHERE BAR -->
   <header class="sticky top-0 z-40 border-b border-[#e6decb]/90 bg-[#fbf9f5]/85 backdrop-blur-md no-print">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-3">
         <div id="brand-initial" class="w-10 h-10 rounded-2xl bg-gradient-to-br from-sage-600 via-sage-500 to-autumn-500 flex items-center justify-center text-white font-serif text-xl font-bold shadow-sm">
-          D
+          J
         </div>
         <div>
           <div class="flex items-center gap-2">
-            <span id="brand-title" class="font-serif font-bold text-lg sm:text-xl tracking-tight text-slatewarm-900">Diego's Peaceful English Sanctuary</span>
+            <span id="brand-title" class="font-serif font-bold text-lg sm:text-xl tracking-tight text-slatewarm-900">Jelena's Peaceful English Sanctuary</span>
             <span id="brand-badge" class="hidden sm:inline-flex items-center gap-1 px-2.5 py-0.5 text-[11px] font-medium rounded-full bg-sage-100 text-sage-800 border border-sage-200">
-              Lesson 02 • The 16-Second Pitch, Economic Debate, Two Truths and a Lie & Game of Life
+              Lesson 03 (Nov 24) • Hotel Brochure, Roleplay & S-Drive
             </span>
           </div>
           <p id="brand-subtitle" class="text-[11px] text-stone-500 hidden md:block">A calm, tidy space with your corrected lesson transcript, timestamps, and flagged vocabulary</p>
@@ -311,7 +332,7 @@
           <div onclick="switchTab('vocab')" class="cursor-pointer p-4 rounded-2xl bg-sage-50/95 border border-sage-200 hover:border-sage-400 transition shadow-sm">
             <div class="text-[11px] font-mono font-semibold uppercase text-sage-700" id="stat-vocab-count">52 Items</div>
             <div class="font-serif font-bold text-slatewarm-900 text-lg mt-0.5">Vocabulary & Idioms</div>
-            <p class="text-[11px] text-stone-600 mt-0.5">B2–C2 words, UK audio & Spanish equivalents</p>
+            <p class="text-[11px] text-stone-600 mt-0.5">B2–C2 words, UK audio & hospitality nuance</p>
           </div>
           <div onclick="switchTab('fixes')" class="cursor-pointer p-4 rounded-2xl bg-autumn-50/95 border border-autumn-200 hover:border-autumn-400 transition shadow-sm">
             <div class="text-[11px] font-mono font-semibold uppercase text-autumn-700" id="stat-fixes-count">12 Fixes</div>
@@ -414,7 +435,7 @@
               <p id="insp-quote" class="text-xs italic text-stone-700 leading-relaxed"></p>
             </div>
             <div class="flex items-center justify-between pt-1 text-xs border-t border-[#e6decb]">
-              <span class="text-stone-500" id="insp-l1-label">🇪🇸 Conexión en español:</span>
+              <span class="text-stone-500" id="insp-l1-label">🌍 Executive &amp; Hospitality Nuance:</span>
               <span id="insp-l1" class="font-semibold text-sage-800"></span>
             </div>
           </div>
@@ -510,28 +531,27 @@
         </div>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
           <div class="sanctuary-subcard rounded-2xl p-5 space-y-2 border-l-4 border-l-sage-500">
-            <span class="text-[11px] font-mono uppercase text-sage-700 font-semibold">Prompt 01 • The 16-Second Elevator Pitch</span>
-            <h4 class="font-serif font-bold text-lg text-slatewarm-900">Concise Persuasion Under Pressure</h4>
+            <span class="text-[11px] font-mono uppercase text-sage-700 font-semibold">Prompt 01 • The 10-Second Fire Pitch</span>
+            <h4 class="font-serif font-bold text-lg text-slatewarm-900">Outcome First, Tech Second</h4>
             <p class="text-stone-600 leading-relaxed">
-              Pick a workplace proposal, audio tech upgrade, or public policy idea. Set a 16-second timer and pitch your argument directly, anchoring your points around tangible citizen impact (quality of life), concrete actions, and measurable outcomes.
+              Practice answering <em>"What is THE METHOD?"</em> in one warm sentence: a needle-free 4-strand hair wellness scan at Le Grand Spa that turns into a bespoke 90-day nutrition and vitality plan you take home.
             </p>
           </div>
           <div class="sanctuary-subcard rounded-2xl p-5 space-y-2 border-l-4 border-l-autumn-500">
-            <span class="text-[11px] font-mono uppercase text-autumn-700 font-semibold">Prompt 02 • Conceptual Nuance</span>
-            <h4 class="font-serif font-bold text-lg text-slatewarm-900">Distinguishing Near-Synonyms</h4>
+            <span class="text-[11px] font-mono uppercase text-autumn-700 font-semibold">Prompt 02 • The 2-Night Weekend Guest</h4>
+            <h4 class="font-serif font-bold text-lg text-slatewarm-900">Handling the Short-Stay Objection</h4>
             <p class="text-stone-600 leading-relaxed">
-              Practice explaining the delicate boundary between two related philosophical or emotional states without using their direct names (e.g., <em>Knowledge</em> vs. <em>Wisdom</em>, <em>Ambition</em> vs. <em>Contentment</em>, or <em>Love</em> vs. <em>Attachment</em>). Highlight who benefits and where superficiality ends.
+              Rehearse reassuring a busy weekend guest in Gstaad: we collect the hair sample here during your stay, and we complete your 60-minute 1:1 consultation online once you're comfortably back home.
             </p>
           </div>
           <div class="sanctuary-subcard rounded-2xl p-5 space-y-2 border-l-4 border-l-sage-500">
-            <span class="text-[11px] font-mono uppercase text-sage-700 font-semibold">Prompt 03 • Storytelling with Suspense</span>
-            <h4 class="font-serif font-bold text-lg text-slatewarm-900">The Strategic Narrative Twist</h4>
+            <span class="text-[11px] font-mono uppercase text-sage-700 font-semibold">Prompt 03 • 1 Question · 1 Link · 1 QR</h4>
+            <h4 class="font-serif font-bold text-lg text-slatewarm-900">Empowering Receptionists Without Pressure</h4>
             <p class="text-stone-600 leading-relaxed">
-              Recount a surprising real-life experience (such as your Mallorca wedding encounter or meeting FC Barcelona staff). Structure your narrative so that the surprising identity or unexpected outcome is withheld until the very last sentence to build maximum curiosity.
+              Guide two Bellevue receptionists through pairing a guest's goal (sleep, skin radiance, recovery) with a Le Grand Spa treatment and inviting them to scan the QR stand.
             </p>
           </div>
         </div>
-      </div>
     </section>
 
   </main>
