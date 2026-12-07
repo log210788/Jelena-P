@@ -8,3 +8,5 @@ Personal lesson archive, cross-referenced rehearsal briefings, interactive trans
 - 📘 **[Lesson 04 Archive (Nov 28, 2026)](./lesson-11-28.html)** — 57.6-min deck walkthrough, pharmacy-to-Alps origin story & embedded 3D Personal Roadmap
 - 📘 **[Lesson 03 Archive (Nov 24, 2026)](./lesson-11-24.html)** — Hotel brochure, workshop roleplay & S-Drive scan walkthrough
 - 🧊 **[Standalone Three.js 3D Slide 11 App (`THE METHOD Personal Roadmap`)](./Slide_11_Personal_Roadmap_Remake.html)** — Full-screen 16:9 interactive 3D presentation slide
+- 📋 **[3D Digital Wellness Questionnaire (Tally-Connected)](./Digital_Wellness_Questionnaire_Tally.html)** — Interactive 3D Bellevue pre-scan questionnaire with Tally.so embed/handoff & webhook support
+- 📋 **[3D Digital Wellness Questionnaire (Standalone)](./Digital_Wellness_Questionnaire_3D.html)** — Standalone 3D Bellevue pre-scan questionnaire & dossier
